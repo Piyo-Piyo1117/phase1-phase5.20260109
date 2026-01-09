@@ -1,0 +1,56 @@
+﻿【Phase5】最新分析
+
+phase5_pareto_candidates.py - Paretoフロンティア分析（集約版＋非集約版）★
+【Phase4】レジメンレベル集計
+
+phase4_regimen_level_classification.py - レジメン別Pareto分類★
+phase4_validation_sensitivity.py - 感度分析検証★
+【Phase3】Y規格スキャン
+
+phase3_Y_scan_local.py - ローカル実行版（先発・後発別）★
+phase3_Y_scan_improved.py - Google Colab対応版
+phase3_needed_mg_calculation.py - 必要投与量計算★
+【Phase2】段差分析
+
+phase2_drug_step_analysis.py - 薬剤別段差検出★
+phase2_regimen_step_analysis.py - レジメン別段差検出（★）
+phase2_outlier_analysis.py - 外れ値分析（P95）★
+phase2_outlier_visualization.py - 外れ値可視化・原因特定（★）
+phase2_visualization.py - 段差グラフ出力
+【可視化】
+
+visualize_drugs_interactive.py - 薬剤別インタラクティブ可視化
+visualize_regimens_interactive.py - レジメン別インタラクティブ可視化
+【ETP詳細検証】
+
+etp_calculation_flow.py - ETP計算フロー解説
+etp_detailed_calc.py - 詳細計算検証
+etp_optimal_solution.py - 最適解算出
+show_etp_prices.py - 薬価表示
+【チェック用】
+
+check_etp.py - ETP RMC計算検証
+check_l01_etp_bsa.py - L01 ETP BSA検証（現在開いているファイル）
+check_l01_etp_simple.py - L01 ETP簡易検証
+check_regimen_rmc.py - レジメンRMC検証
+check_regimen_id_filter.py - レジメンIDフィルタ検証
+check_etp_24866.py - ETP特定値検証
+check_distribution.py - 分布確認（★:正規分布か確認するもの）
+check_columns.py - 列構成確認
+calc_drug_outputs_csv.py - 薬剤別出力CSV計算★（☆:主解析:先発・後発あるもののみ、追解析:ミッシングは置き換えて）
+
+ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+流れについて記載する
+目的（1～3行）
+
+入力ファイル一覧（パス・列名・例）
+
+出力ファイル一覧（CSV・PNG・ログ）
+
+実行手順（コマンド1行で良い）
+
+コード（そのまま貼る）
+
+生成された図（画像）
+
+困っている点（箇条書き）

@@ -1,0 +1,846 @@
+﻿regimen_id,cancer,sub,regimen_name,abbr,剤形,dose_value,dose_unit,times,回,cycle_days,日,phase,branch,dose_rule_id,ページ番号,行番号
+B01,乳がん,乳がん,AC（DXR＋CPA）療法,DXR,IV,60,mg/m^2,1,回,21,日,,,,301-①,234
+B01,乳がん,乳がん,AC（DXR＋CPA）療法,CPA,IV,600,mg/m^2,1,回,21,日,,A,,301-①,235
+B01,乳がん,乳がん,DTX 単独療法(AC followed by DTX),DTX,IV,60,mg,1,回,21,日,,,,301-①,236
+B02,乳がん,乳がん,AC（DXR＋CPA）療法,DXR,IV,60,mg/m^2,1,回,21,日,,,,301-②,237
+B02,乳がん,乳がん,AC（DXR＋CPA）療法,CPA,IV,600,mg/m^2,1,回,21,日,,B,,301-②,238
+B02,乳がん,乳がん,Weekly PTX 単独療法(AC followed by PTX),PTX,IV,80,mg/m^2,1,回,7,日,,,,301-②,239
+B03,乳がん,乳がん,dose-dense AC療法,DXR,IV,60,mg/m^2,1,回,14,日,,,,301-③,240
+B03,乳がん,乳がん,dose-dense AC療法,CPA,IV,600,mg/m^2,1,回,14,日,,,,301-③,241
+B03,乳がん,乳がん, PTX 療法(dose-dense AC療法に続いて),PTX,IV,175,mg/m^2,1,回,14,日,,,,301-③,242
+B04,乳がん,乳がん,Trastuzumab 単独療法（A法毎週投与）,TRASTU,IV,2,mg/kg,1,回,7,日,,,,307-①,243
+B05,乳がん,乳がん,Trastuzumab 単独療法（B法3週間ごと投与）,TRASTU,IV,6,mg/kg,1,回,21,日,,,,307-②,244
+B06,乳がん,乳がん,Trastuzumab+DTX+CBDCA+-Pertuzumab療法,PERTUZ,IV,420,mg,1,回,21,日,,,,311,245
+B06,乳がん,乳がん,Trastuzumab+DTX+CBDCA+-Pertuzumab療法,TRASTU,IV,6,mg/kg,1,回,21,日,,,,311,246
+B06,乳がん,乳がん,Trastuzumab+DTX+CBDCA+-Pertuzumab療法,DTX,IV,75,mg/m^2,1,回,21,日,,,,311,247
+B06,乳がん,乳がん,Trastuzumab+DTX+CBDCA+-Pertuzumab療法,CBDCA,IV,6,AUC,1,回,21,日,,,,311,248
+B07,乳がん,乳がん,Pembrolizumab＋CBDCA＋PTX 療法,PEMBRO,IV,200,mg,1,回,21,日,,,,318,249
+B07,乳がん,乳がん,Pembrolizumab＋CBDCA＋PTX 療法,PTX,IV,80,mg/m^2,3,回,21,日,,,,318,250
+B07,乳がん,乳がん,Pembrolizumab＋CBDCA＋PTX 療法,CBDCA,IV,5,AUC,1,回,21,日,,,,318,251
+B08,乳がん,乳がん,Pembrolizumab＋AC（DXR＋CPA）療法,PEMBRO,IV,200,mg,1,回,21,日,,,,323,252
+B08,乳がん,乳がん,Pembrolizumab＋AC（DXR＋CPA）療法,DXR,IV,60,mg/m^2,1,回,21,日,,,,323,253
+B08,乳がん,乳がん,Pembrolizumab＋AC（DXR＋CPA）療法,CPA,IV,600,mg/m^2,1,回,21,日,,A,,323,254
+B09,乳がん,乳がん,Pembrolizumab 単独療法（術後３週ごと）,PEMBRO,IV,200,mg,1,回,21,日,,B,,326,5
+B10,乳がん,乳がん,Pembrolizumab 単独療法（術後6週ごと）,PEMBRO,IV,400,mg,1,回,42,日,,,,327,256
+B11,乳がん,乳がん,TC（DTX＋CPA）療法,DTX,IV,75,mg/m^2,1,回,21,日,,,,328,257
+B11,乳がん,乳がん,TC（DTX＋CPA）療法,CPA,IV,600,mg/m^2,1,回,21,日,,,,328,258
+B12,乳がん,乳がん,CMF（CPA＋MTX＋5-FU）療法,CPA,PO,100,mg/m^2,14,回,28,日,,,,332,259
+B12,乳がん,乳がん,CMF（CPA＋MTX＋5-FU）療法,MTX,IV,40,mg/m^2,2,回,28,日,,,,332,260
+B12,乳がん,乳がん,CMF（CPA＋MTX＋5-FU）療法,5-FU,IV,600,mg/m^2,2,回,28,日,,飛ばし、伺う,,332,261
+B13,乳がん,乳がん,S-1＋内分泌（AI or TAM）療法,S-1,PO,120,mg,2,回,21,日,,,,335,262
+B13,乳がん,乳がん,S-1＋内分泌（AI or TAM）療法,TAM,PO,20,mg,1,回,21,日,,,,335,263
+B14,乳がん,乳がん,Abemaciclib＋Fulvestrant療法,ABEMAC,PO,150,mg,28,回,28,日,,,,339-①,264
+B14,乳がん,乳がん,Abemaciclib＋Fulvestrant療法,FULVES,IV,500,mg,2,回,28,日,,,,339-①,265
+B15,乳がん,乳がん,Abemaciclib＋内分泌（Fulvestrant or AI or TAM）療法,ABEMAC,PO,150,mg,28,回,28,日,,,,339-②,266
+B15,乳がん,乳がん,Abemaciclib＋内分泌（Fulvestrant or AI or TAM）療法,ANASTRO,PO,1,mg,28,回,28,日,,1,,339-②,267
+B16,乳がん,乳がん,Palbociclib＋Letrozole療法,PALBOC,PO,125,mg,21,回,28,日,,1,,345-①,268
+B16,乳がん,乳がん,Palbociclib＋Letrozole療法,LETROZ,PO,3,mg,28,回,28,日,,2,,345-①,269
+B17,乳がん,乳がん,Palbociclib＋Fulvestrant 療法,PALBOC,PO,125,mg,21,回,28,日,,2,,345-②,270
+B17,乳がん,乳がん,Palbociclib＋Fulvestrant 療法,FULVES,IV,500,mg,1,回,28,日,,,,345-②,271
+B18,乳がん,乳がん,Everolimus＋Exemestane 療法,EVEROL,PO,10,mg,1,回,1,日,,,,349,272
+B18,乳がん,乳がん,Everolimus＋Exemestane 療法,EXEMES,PO,25,mg,1,回,1,日,,,,349,273
+B19,乳がん,乳がん,S-1 単独療法,S-1,PO,60,mg,28,回,42,日,,A,,351,274
+B20,乳がん,乳がん,Capecitabine 単独療法（A法4週ごと）,CAPECI,PO,1200,mg,42,回,28,日,,B,,353-①,275
+B21,乳がん,乳がん,Capecitabine 単独療法（B法3週ごと）,CAPECI,PO,1800,mg,28,回,21,日,,,,353-②,276
+B22,乳がん,乳がん,nab-PTX 単独療法,nab-P,IV,260,mg/m^2,1,回,21,日,,,,358,277
+B23,乳がん,乳がん,BV＋PTX療法,BV,IV,10,mg/kg,2,回,28,日,,,,361,278
+B23,乳がん,乳がん,BV＋PTX療法,PTX,IV,90,mg/m^2,3,回,28,日,,1,,361,279
+B24,乳がん,乳がん,Pertuzumab＋Trastuzumab＋DTX 療法,PERTUZ,IV,420,mg,1,回,21,日,,1,,365-①,280
+B24,乳がん,乳がん,Pertuzumab＋Trastuzumab＋DTX 療法,TRASTU,IV,6,mg/kg,1,回,21,日,,1,,365-①,281
+B24,乳がん,乳がん,Pertuzumab＋Trastuzumab＋DTX 療法,DTX,IV,75,mg/m^2,1,回,21,日,,2,,365-①,282
+B25,乳がん,乳がん,DTX 単独療法,DTX,IV,60,mg/m^2,1,回,21,日,,1,,365-②,283
+B26,乳がん,乳がん,Pertuzumab＋Trastuzumab＋Weekly PTX 療法,PERTUZ,IV,420,mg,1,回,21,日,,1,,374－①,284
+B26,乳がん,乳がん,Pertuzumab＋Trastuzumab＋Weekly PTX 療法,TRASTU,IV,6,mg,1,回,21,日,,1,,374－①,285
+B26,乳がん,乳がん,Pertuzumab＋Trastuzumab＋Weekly PTX 療法,PTX,IV,80,mg/m^2,3,回,21,日,,2,,374－①,286
+B27,乳がん,乳がん,Weekly PTX 単独療法,PTX,IV,80,mg/m^2,1,回,7,日,,,,374－②,287
+B28,乳がん,乳がん,Lapatinib＋AI 療法,LAPATI,PO,1500,mg,1,回,1,日,,,,381,288
+B28,乳がん,乳がん,Lapatinib＋AI 療法,ANASTRO,PO,1,mg,1,回,1,日,,,,381,289
+B29,乳がん,乳がん,Trastuzumab Deruxtecan（T-DXd）単独療法,T-DXd,IV,5,mg/kg,1,回,21,日,,,,385,290
+B30,乳がん,乳がん,Trastuzumab Emtansine（T-DM1）単独療法,T-DM1,IV,4,mg/kg,1,回,21,日,,,,391,291
+B31,乳がん,乳がん,Lapatinib＋Capecitabine 療法,CAPECI,PO,1500,mg,2,回,21,日,,,,396,292
+B31,乳がん,乳がん,Lapatinib＋Capecitabine 療法,LAPATI,PO,1250,mg,1,回,21,日,,1,,396,293
+B32,乳がん,乳がん,Pertuzumab＋Trastuzumab＋Eribulin 療法,PERTUZ,IV,420,mg,1,回,21,日,,1,,402－①,294
+B32,乳がん,乳がん,Pertuzumab＋Trastuzumab＋Eribulin 療法,TRASTU,IV,6,mg/kg,1,回,21,日,,1,,402－①,295
+B32,乳がん,乳がん,Pertuzumab＋Trastuzumab＋Eribulin 療法,ERIBUL,IV,1,mg/m^2,2,回,21,日,,2,,402－①,296
+B33,乳がん,乳がん,Eribulin 単独療法,ERIBUL,IV,1,mg/m^2,2,回,21,日,,1,,402－②,297
+B34,乳がん,乳がん,Pertuzumab＋Trastuzumab＋GEM 療法,PERTUZ,IV,420,mg,1,回,21,日,,1,,407－①,298
+B34,乳がん,乳がん,Pertuzumab＋Trastuzumab＋GEM 療法,TRASTU,IV,6,mg/kg,1,回,21,日,,1,,407－①,299
+B34,乳がん,乳がん,Pertuzumab＋Trastuzumab＋GEM 療法,GEM,IV,1250,mg/m^2,2,回,21,日,,2,,407－①,300
+B35,乳がん,乳がん,GEM 単独療法,GEM,IV,1250,mg/m^2,2,回,21,日,,,,407－②,301
+B36,乳がん,乳がん,Pertuzumab＋Trastuzumab＋VNR 療法,PERTUZ,IV,420,mg,1,回,21,日,,,,412-①,302
+B36,乳がん,乳がん,Pertuzumab＋Trastuzumab＋VNR 療法,TRASTU,IV,6,mg/kg,1,回,21,日,,,,412-①,303
+B36,乳がん,乳がん,Pertuzumab＋Trastuzumab＋VNR 療法,VNR,IV,25,mg/m^2,2,回,21,日,,,,412-①,304
+B37,乳がん,乳がん,VNR 単独療法,VNR,IV,25,mg/m^2,2,回,21,日,,,,412-②,305
+B38,乳がん,乳がん,Atezolizumab＋nab-PTX 療法,ATEZOL,IV,840,mg,2,回,28,日,,,,416,306
+B38,乳がん,乳がん,Atezolizumab＋nab-PTX 療法,nab-P,IV,100,mg/m^2,3,回,28,日,,,,416,307
+B39,乳がん,乳がん,Pembrolizumab ＋nab-PTX 療法,PEMBRO,IV,200,mg,1,回,21,日,,,,423,308
+B39,乳がん,乳がん,Pembrolizumab ＋nab-PTX 療法,nab-P,IV,100,mg/m^2,3,回,28,日,,,,423,309
+B40,乳がん,乳がん,Pembrolizumab ＋Weekly PTX 療法,PEMBRO,IV,200,mg,1,回,21,日,,,,427,310
+B40,乳がん,乳がん,Pembrolizumab ＋Weekly PTX 療法,PTX,IV,90,mg/m^2,3,回,28,日,,,,427,311
+B41,乳がん,乳がん,Pembrolizumab ＋CBDCA＋GEM 療法,PEMBRO,IV,200,mg,1,回,21,日,,,,431,312
+B41,乳がん,乳がん,Pembrolizumab ＋CBDCA＋GEM 療法,CBDCA,IV,2,AUC,2,回,21,日,,,,431,313
+B41,乳がん,乳がん,Pembrolizumab ＋CBDCA＋GEM 療法,GEM,IV,1000,mg/m^2,2,回,21,日,,,,431,314
+B42,乳がん,乳がん,Olaparib 単独療法,OLAPAR,PO,300,mg,2,回,1,日,,,,434,315
+C01,大腸がん,大腸がん,mFOLFOX6(5-FU+L-LV+L-OHP)+-BV療法,L-OHP,,85,mg/m^2,1,回,14,日,,,,552,383
+C01,大腸がん,大腸がん,mFOLFOX6(5-FU+L-LV+L-OHP)+-BV療法,L-LV,,200,mg/m^2,1,回,14,日,,,,552,384
+C01,大腸がん,大腸がん,mFOLFOX6(5-FU+L-LV+L-OHP)+-BV療法,5-FU,,400,mg/m^2,1,回,14,日,,,,552,385
+C01,大腸がん,大腸がん,mFOLFOX6(5-FU+L-LV+L-OHP)+-BV療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,552,386
+C01,大腸がん,大腸がん,mFOLFOX6(5-FU+L-LV+L-OHP)+-BV療法,BV,,5,mg/kg,1,回,14,日,,,,552,387
+C02,大腸がん,大腸がん,CAPOX(Capecitabine+L-OHP)+-BV療法,BV,,8,mg/kg,1,回,21,日,,,,557,388
+C02,大腸がん,大腸がん,CAPOX(Capecitabine+L-OHP)+-BV療法,L-OHP,,130,mg/m^2,1,回,21,日,,,,557,389
+C02,大腸がん,大腸がん,CAPOX(Capecitabine+L-OHP)+-BV療法,CAPECI,,1500,mg/m^2,28,回,21,日,,,,557,390
+C03,大腸がん,大腸がん,Capecitabine+RT(放射線)療法,CAPECI,,1200,mg,10,回,7,日,,,,563,394
+C04,大腸がん,大腸がん,SOX(S-1+L-OHP)+BV療法,BV,,8,mg/kg,1,回,21,日,,,,566,391
+C04,大腸がん,大腸がん,SOX(S-1+L-OHP)+BV療法,L-OHP,,130,mg/m^2,1,回,21,日,,,,566,392
+C04,大腸がん,大腸がん,SOX(S-1+L-OHP)+BV療法,S-1,,60,mg,28,回,21,日,,,,566,393
+C05,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+-BV療法,BV,,5,mg/kg,1,回,14,日,,,,571,395
+C05,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+-BV療法,CPT-11,,150,mg/m^2,1,回,14,日,,,,571,396
+C05,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+-BV療法,L-LV,,200,mg/m^2,1,回,14,日,,,,571,397
+C05,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+-BV療法,5-FU,,400,mg/m^2,1,回,14,日,,,,571,398
+C05,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+-BV療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,571,399
+C06,大腸がん,大腸がん,IRIS(S-1+CPT-11)+-BV療法,BV,,5,mg/kg,2,回,28,日,,,,575,400
+C06,大腸がん,大腸がん,IRIS(S-1+CPT-11)+-BV療法,CPT-11,,125,mg/m^2,2,回,28,日,,,,575,401
+C06,大腸がん,大腸がん,IRIS(S-1+CPT-11)+-BV療法,S-1,,60,mg,28,回,28,日,,,,575,402
+C07,大腸がん,大腸がん,FOLFOXIRI(5-FU+L-LV+L-OHP+CPT-11)+-BV療法,BV,,5,mg/kg,1,回,14,日,,,,582,403
+C07,大腸がん,大腸がん,FOLFOXIRI(5-FU+L-LV+L-OHP+CPT-11)+-BV療法,CPT-11,,165,mg/m^2,1,回,14,日,,,,582,404
+C07,大腸がん,大腸がん,FOLFOXIRI(5-FU+L-LV+L-OHP+CPT-11)+-BV療法,L-OHP,,85,mg/m^2,1,回,14,日,,,,582,405
+C07,大腸がん,大腸がん,FOLFOXIRI(5-FU+L-LV+L-OHP+CPT-11)+-BV療法,L-LV,,200,mg/m^2,1,回,14,日,,,,582,406
+C07,大腸がん,大腸がん,FOLFOXIRI(5-FU+L-LV+L-OHP+CPT-11)+-BV療法,5-FU,,3200,mg/m^2,1,回,14,日,,,,582,407
+C08,大腸がん,大腸がん,CAPIRI ( Capecitabine+CPT-11 ) +BV療法,BV,,8,mg/kg,1,回,21,日,,,,587,408
+C08,大腸がん,大腸がん,CAPIRI ( Capecitabine+CPT-11 ) +BV療法,CPT-11,,200,mg/m^2,1,回,21,日,,,,587,409
+C08,大腸がん,大腸がん,CAPIRI ( Capecitabine+CPT-11 ) +BV療法,CAPECI,,1200,mg,28,回,21,日,,,,587,410
+C09,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Ramucirumab療法,RAMUCI,,8,mg/kg,1,回,14,日,,,,592,411
+C09,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Ramucirumab療法,CPT-11,,150,mg/m^2,1,回,14,日,,,,592,412
+C09,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Ramucirumab療法,L-LV,,200,mg/m^2,1,回,14,日,,,,592,413
+C09,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Ramucirumab療法,5-FU,,400,mg/m^2,1,回,14,日,,,,592,414
+C09,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Ramucirumab療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,592,415
+C10,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Aflibercept療法,AFLIBE,,4,mg/kg,1,回,14,日,,,,596,416
+C10,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Aflibercept療法,CPT-11,,150,mg/m^2,1,回,14,日,,,,596,417
+C10,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Aflibercept療法,L-LV,,200,mg/m^2,1,回,14,日,,,,596,418
+C10,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Aflibercept療法,5-FU,,400,mg/m^2,1,回,14,日,,,,596,419
+C10,大腸がん,大腸がん,FOLFIRI(5-FU+L-LV+CPT-11)+Aflibercept療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,596,420
+C11,大腸がん,大腸がん,Panitumumab単独療法,PANITU,,6,mg/kg,1,回,14,日,,,,601-①,421
+C12,大腸がん,大腸がん,Panitumumab + mFOLFOX6 併用療法,PANITU,,6,mg/kg,1,回,14,日,,,,601-②,422
+C12,大腸がん,大腸がん,Panitumumab + mFOLFOX6 併用療法,L-OHP,,85,mg/m^2,1,回,14,日,,,,601-②,423
+C12,大腸がん,大腸がん,Panitumumab + mFOLFOX6 併用療法,L-LV,,200,mg/m^2,1,回,14,日,,,,601-②,424
+C12,大腸がん,大腸がん,Panitumumab + mFOLFOX6 併用療法,5-FU,,400,mg/m^2,1,回,14,日,,,,601-②,425
+C12,大腸がん,大腸がん,Panitumumab + mFOLFOX6 併用療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,601-②,426
+C13,大腸がん,大腸がん,Panitumumab +FOLFIRI 併用療法,PANITU,,6,mg/kg,1,回,14,日,,,,601-③,427
+C13,大腸がん,大腸がん,Panitumumab +FOLFIRI 併用療法,CPT-11,,150,mg/m^2,1,回,14,日,,,,601-③,428
+C13,大腸がん,大腸がん,Panitumumab +FOLFIRI 併用療法,L-LV,,200,mg/m^2,1,回,14,日,,,,601-③,429
+C13,大腸がん,大腸がん,Panitumumab +FOLFIRI 併用療法,5-FU,,400,mg/m^2,1,回,14,日,,,,601-③,430
+C13,大腸がん,大腸がん,Panitumumab +FOLFIRI 併用療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,601-③,431
+C14,大腸がん,大腸がん,Cetuximab+FOLFOX6 療法,CETUXI,,250,mg/m^2,2,回,14,日,,,,606-①,432
+C14,大腸がん,大腸がん,Cetuximab+FOLFOX6療法,L-OHP,,85,mg/m^2,1,回,14,日,,,,606-①,433
+C14,大腸がん,大腸がん,Cetuximab+FOLFOX6療法,L-LV,,200,mg/m^2,1,回,14,日,,,,606-①,434
+C14,大腸がん,大腸がん,Cetuximab+FOLFOX6療法,5-FU,,400,mg/m^2,1,回,14,日,,,,606-①,435
+C14,大腸がん,大腸がん,Cetuximab+FOLFOX6療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,606-①,436
+C15,大腸がん,大腸がん,Cetuximab+FOLFIRI療法,CETUXI,,250,mg/m^2,1,回,14,日,,,,606-②,437
+C15,大腸がん,大腸がん,Cetuximab+FOLFIRI療法,CPT-11,,150,mg/m^2,1,回,14,日,,,,606-②,438
+C15,大腸がん,大腸がん,Cetuximab+FOLFIRI療法,L-LV,,200,mg/m^2,1,回,14,日,,,,606-②,439
+C15,大腸がん,大腸がん,Cetuximab+FOLFIRI療法,5-FU,,400,mg/m^2,1,回,14,日,,,,606-②,440
+C15,大腸がん,大腸がん,Cetuximab+FOLFIRI療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,606-②,441
+C16,大腸がん,大腸がん,CPT-11+Cetuximab療法,CPT-11,,150,mg/m^2,3,回,42,日,,,,611,442
+C16,大腸がん,大腸がん,"CPT-11+Cetuximab療法,（CETU2回目以降）",CETUXI,,250,mg/m^2,7,回,42,日,,,,611,443
+C17,大腸がん,大腸がん,CPT-11+Panitumumab療法,CPT-11,,150,mg/m^2,1,回,14,日,,,,615,444
+C17,大腸がん,大腸がん,CPT-11+Panitumumab療法,PANITU,,6,mg/kg,1,回,14,日,,,,615,445
+C18,大腸がん,大腸がん,"Cetuximab単独療法,（2回目以降）",CETUXI,,250,mg/m^2,1,回,7,日,,,,618,446
+C19,大腸がん,大腸がん,Trifluridine/Tipiracil(TAS-102)+-BV療法,TRIFLU,,55,mg,20,回,28,日,,,,620,447
+C19,大腸がん,大腸がん,Trifluridine/Tipiracil(TAS-102)+-BV療法,BV,,5,mg/kg,2,回,28,日,,,,620,448
+C20,大腸がん,大腸がん,Regorafenib単独療法,REGORA,,160,mg,21,回,28,日,,,,624,449
+C21,大腸がん,大腸がん,Cetuximab+Encorafenib+Binimetinib療法,CETUXI,,250,mg/m^2,1,回,7,日,,,,628,450
+C21,大腸がん,大腸がん,Cetuximab+Encorafenib+Binimetinib療法,ENCORA,,300,mg,7,回,7,日,,,,628,451
+C21,大腸がん,大腸がん,Cetuximab+Encorafenib+Binimetinib療法,BINIME,,45,mg,14,回,7,日,,,,628,452
+C22,大腸がん,大腸がん,Nivolumab単独療法 (MSI-High)２週ごと,NIVOLU,,240,mg,1,回,14,日,,,,636-①,453
+C23,大腸がん,大腸がん,Nivolumab単独療法 (MSI-High)４週ごと,NIVOLU,,480,mg,1,回,28,日,,,,636-②,454
+C24,大腸がん,大腸がん,Nivolumab+Ipilimumab療法 (MSI-High),NIVOLU,,240,mg,1,回,21,日,,,,638-①,455
+C24,大腸がん,大腸がん,Nivolumab+Ipilimumab療法 (MSI-High),IPILIM,,1,mg/kg,1,回,21,日,,,,638-①,456
+C24,大腸がん,大腸がん,Nivolumab単独療法 (MSI-High)２週ごと,NIVOLU,,240,mg,1,回,14,日,,,,638-①,457
+C25,大腸がん,大腸がん,Nivolumab+Ipilimumab療法 (MSI-High),NIVOLU,,240,mg,1,回,21,日,,,,638-②,458
+C25,大腸がん,大腸がん,Nivolumab+Ipilimumab療法 (MSI-High),IPILIM,,1,mg/kg,1,回,21,日,,,,638-②,459
+C25,大腸がん,大腸がん,Nivolumab単独療法 (MSI-High)4週ごと,NIVOLU,,480,mg,1,回,28,日,,,,638-②,460
+C26,大腸がん,大腸がん,Pertuzumab＋Trastuzumab 療法,PERTUZ,,420,mg,1,回,21,日,,,,641,461
+C26,大腸がん,大腸がん,Pertuzumab＋Trastuzumab 療法,TRASTU,,6,mg/kg,1,回,21,日,,,,641,462
+E01,食道がん,食道がん,DCF(DTX+CDDP+5-FU)療法,DTX,,40,mg/m^2,2,回,28,日,,,,513,350
+E01,食道がん,食道がん,DCF(DTX+CDDP+5-FU)療法,CDDP,,80,mg/m^2,1,回,28,日,,,,513,351
+E01,食道がん,食道がん,DCF(DTX+CDDP+5-FU)療法,5-FU,,800,mg/m^2,5,回,28,日,,,,513,352
+E02,食道がん,食道がん,FP(5-FU+CDDP)+RT(放射線)療法,5-FU,,1000,mg/m^2,4,回,28,日,,,,518－①,353
+E02,食道がん,食道がん,FP(5-FU+CDDP)+RT(放射線)療法,CDDP,,75,mg/m^2,1,回,28,日,,,,518－①,354
+E03,食道がん,食道がん,FP(5-FU+CDDP療法のみ,5-FU,,800,mg/m^2,5,回,28,日,,,,518－②,355
+E03,食道がん,食道がん,FP(5-FU+CDDP療法のみ,CDDP,,80,mg/m^2,1,回,28,日,,,,518－②,356
+E04,食道がん,食道がん,FP(5-FU+CDDP)+Pembrolizumab療法,PEMBRO,,200,mg,1,回,21,日,,,,518－③,357
+E04,食道がん,食道がん,FP(5-FU+CDDP)+Pembrolizumab療法,CDDP,,80,mg/m^2,1,回,21,日,,,,518－③,358
+E04,食道がん,食道がん,FP(5-FU+CDDP)+Pembrolizumab療法,5-FU,,800,mg/m^2,5,回,21,日,,,,518－③,359
+E05,食道がん,食道がん,FP(5-FU+CDDP)+Nivolumab療法,NIVOLU,,240,mg,2,回,28,日,,,,518－④,360
+E05,食道がん,食道がん,FP(5-FU+CDDP)+Nivolumab療法,5-FU,,800,mg/m^2,5,回,28,日,,,,518－④,361
+E05,食道がん,食道がん,FP(5-FU+CDDP)+Nivolumab療法,CDDP,,80,mg/m^2,1,回,28,日,,,,518－④,362
+E06,食道がん,食道がん,Nivolumab＋Ipilimumab療法（NIVOLU240mg）,NIVOLU,,240,mg,3,回,42,日,,,,527－①,363
+E06,食道がん,食道がん,Nivolumab＋Ipilimumab療法（NIVOLU240mg）,IPILIM,,1,mg/kg,1,回,42,日,,,,527－①,364
+E07,食道がん,食道がん,Nivolumab＋Ipilimumab療法（NIVOLU360mg）,NIVOLU,,360,mg,2,回,42,日,,,,527－②,365
+E07,食道がん,食道がん,Nivolumab＋Ipilimumab療法（NIVOLU360mg）,IPILIM,,1,mg/kg,1,回,42,日,,,,527－②,366
+E08,食道がん,食道がん,FOLFOX(5-FU+L-LV+L-OHP)療法,L-OHP,,85,mg/m^2,1,回,14,日,,,,529-①,367
+E08,食道がん,食道がん,FOLFOX(5-FU+L-LV+L-OHP)療法,L-LV,,200,mg/m^2,1,回,14,日,,,,529-①,368
+E08,食道がん,食道がん,FOLFOX(5-FU+L-LV+L-OHP)療法,5-FU,,400,mg/m^2,1,回,14,日,,,,529-①,369
+E08,食道がん,食道がん,FOLFOX(5-FU+L-LV+L-OHP)療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,529-①,370
+E09,食道がん,食道がん,FOLFOX(5-FU+L-LV+L-OHP)+-RT(放射線)療法,L-OHP,,85,mg/m^2,1,回,14,日,,,,529-②,371
+E09,食道がん,食道がん,FOLFOX(5-FU+L-LV+L-OHP)+-RT(放射線)療法,L-LV,,200,mg/m^2,1,回,14,日,,,,529-②,372
+E09,食道がん,食道がん,FOLFOX(5-FU+L-LV+L-OHP)+-RT(放射線)療法,5-FU,,400,mg/m^2,1,回,14,日,,,,529-②,373
+E09,食道がん,食道がん,FOLFOX(5-FU+L-LV+L-OHP)+-RT(放射線)療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,529-②,374
+E10,食道がん,食道がん,Nedaplatin+5-FU療法,5-FU,,800,mg/m^2,5,回,28,日,,,,534-①,375
+E10,食道がん,食道がん,Nedaplatin+5-FU療法,NEDAPL,,90,mg/m^2,1,回,28,日,,,,534-①,376
+E11,食道がん,食道がん,Weekly PTX 単独療法,PTX,,100,mg/m^2,6,回,49,日,,,,537,377
+E12,食道がん,食道がん,DTX単独療法,DTX,,70,mg/m^2,1,回,21,日,,,,541,378
+E13,食道がん,食道がん,Nivolimab単独療法（NIVOLU240mg、進行・再発2wごと）,NIVOLU,,240,mg,1,回,14,日,,,,544-①,379
+E14,食道がん,食道がん,Nivolimab単独療法（NIVOLU480mg 進行・再発4wごと）,NIVOLU,,240,mg,1,回,14,日,,,,544-②,380
+E15,食道がん,食道がん,Pembrolizumab単独療法、3週ごと,PEMBRO,,200,mg,1,回,21,日,,,,546－①,381
+E16,食道がん,食道がん,Pembrolizumab単独療法、6週ごと,PEMBRO,,400,mg,1,回,42,日,,,,546－②,382
+G01,胃がん,胃がん,S-1単独療法,S-1,,40,mg/m^2,56,回,42,日,,,,442,316
+G02,胃がん,胃がん,"S-1+DTX療法,（切除不能・再発）",S-1,,40,mg/m^2,28,回,21,日,,,,447-①,317
+G02,胃がん,胃がん,"S-1+DTX療法,（切除不能・再発）",DTX,,40,mg/m^2,1,回,21,日,,,,447-①,318
+G03,胃がん,胃がん,"S-1+DTX療法,（術後補助、1コース目）",S-1,,40,mg/m^2,28,回,21,日,,,,447-②,319
+G04,胃がん,胃がん,"S-1+DTX療法,（術後補助、2～７コース目）",DTX,,40,mg/m^2,1,回,21,日,,,,447-③,320
+G04,胃がん,胃がん,"S-1+DTX療法,（術後補助、2～７コース目）",S-1,,40,mg/m^2,28,回,21,日,,,,447-③,321
+G05,胃がん,胃がん,"S-1+DTX療法,（術後補助、8コース目以降）",S-1,,40,mg/m^2,56,回,42,日,,,,447-④,322
+G06,胃がん,胃がん,SOX(S-1+L-OHP)療法,S-1,,40,mg/m^2,28,回,21,日,,,,454,323
+G06,胃がん,胃がん,SOX(S-1+L-OHP)療法,L-OHP,,100,mg/m^2,1,回,21,日,,,,454,324
+G07,胃がん,胃がん,Nivolumab＋SOX（S-1＋L-OHP）療法,S-1,,80,mg/m^2,2,回,21,日,,,,459,325
+G07,胃がん,胃がん,Nivolumab＋SOX（S-1＋L-OHP）療法,NIVOLU,,360,mg,1,回,21,日,,,,459,326
+G07,胃がん,胃がん,Nivolumab＋SOX（S-1＋L-OHP）療法,L-OHP,,130,mg/m^2,1,回,21,日,,,,459,327
+G08,胃がん,胃がん,S-1+CDDP療法,S-1,,40,mg/m^2,42,回,35,日,,,,464,328
+G08,胃がん,胃がん,S-1+CDDP療法,CDDP,,60,mg/m^2,1,回,35,日,,,,464,329
+G09,胃がん,胃がん,mFOLFOX6(5-FU+L-LV+L-OHP)療法,L-OHP,,85,mg/m^2,1,回,14,日,,,,470,330
+G09,胃がん,胃がん,mFOLFOX6(5-FU+L-LV+L-OHP)療法,L-LV,,200,mg/m^2,1,回,14,日,,,,470,331
+G09,胃がん,胃がん,mFOLFOX6(5-FU+L-LV+L-OHP)療法,5-FU,,400,mg/m^2,1,回,14,日,,,,470,332
+G09,胃がん,胃がん,mFOLFOX6(5-FU+L-LV+L-OHP)療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,470,333
+G10,胃がん,胃がん,XP(Capecitabine+CDDP)+Trastuzumab療法,CAPECI,,1000,mg/m^2,28,回,21,日,,,,474-①,334
+G10,胃がん,胃がん,XP(Capecitabine+CDDP)+Trastuzumab療法,CDDP,,80,mg/m^2,1,回,21,日,,,,474-①,335
+G10,胃がん,胃がん,XP(Capecitabine+CDDP)+Trastuzumab療法,TRASTU,,6,mg/kg,1,回,21,日,,,,474-①,336
+G11,胃がん,胃がん,XP(Capecitabine+CDDP)療法,CAPECI,,1000,mg/m^2,28,回,21,日,,,,474－②,337
+G11,胃がん,胃がん,XP(Capecitabine+CDDP)療法,CDDP,,80,mg/m^2,1,回,21,日,,,,474－②,338
+G12,胃がん,胃がん,Ramucirumab+PTX療法,RAMUCI,,8,mg/kg,2,回,28,日,,,,481-①,339
+G12,胃がん,胃がん,Ramucirumab+PTX療法,PTX,,80,mg/m^2,3,回,28,日,,,,481-①,340
+G13,胃がん,胃がん,Ramucirumab単独療法,RAMUCI,,8,mg/kg,1,回,14,日,,,,481-②,341
+G14,胃がん,胃がん,Ramucirumab+Weekly nab-PTX療法,RAMUCI,,8,mg/kg,2,回,28,日,,,,486,342
+G14,胃がん,胃がん,Ramucirumab+Weekly nab-PTX療法,nab-P,,100,mg/m^2,3,回,28,日,,,,486,343
+G15,胃がん,胃がん,Weekly nab-PTX療法 ,nab-P,,100,mg/m^2,3,回,28,日,,,,492-①,344
+G16,胃がん,胃がん,Tri-weekly nab-PTX療法,nab-P,,260,mg/m^2,1,回,21,日,,,,492-②,345
+G17,胃がん,胃がん,Trifluridine/Tipiracil（FTD/TPI）単独療法,TRIFLU,,55,mg/m^2,20,回,28,日,,,,497,346
+G18,胃がん,胃がん,Nivolumab単独療法（２週ごと）,NIVOLU,,240,mg,1,回,14,日,,,,501-①,347
+G19,胃がん,胃がん,Nivolumab単独療法（４週ごと）,NIVOLU,,480,mg,1,回,28,日,,,,501-②,348
+G20,胃がん,胃がん,Trastuzumab Deruxtecan単独療法,T-DXd,,6,mg/kg,1,回,21,日,,,,503,349
+Gyn-1,婦人科がん,子宮頸がん,CDDP+RT(放射線)療法,CDDP,,40,mg/m^2,6,回,36,日,,,,744,510
+Gyn-10,婦人科がん,卵巣がん,TC(PTX+CBDCA)療法3週ごと,PTX,,180,mg/m^2,1,回,28,日,,,,771-①,529
+Gyn-10,婦人科がん,卵巣がん,TC(PTX+CBDCA)療法3週ごと,CBDCA,,6,AUC,1,回,28,日,,,,771-①,530
+Gyn-11,婦人科がん,卵巣がん,TC(PTX+CBDCA)療法、プラチナ感受性,PTX,,180,mg/m^2,1,回,28,日,,,,771-②,531
+Gyn-11,婦人科がん,卵巣がん,TC(PTX+CBDCA)療法、プラチナ感受性,CBDCA,,6,AUC,1,回,28,日,,,,771-②,532
+Gyn-12,婦人科がん,卵巣がん,dose-dense TC(Weekly PTX+CBDCA)療法,PTX,,80,mg/m^2,3,回,21,日,,,,774,533
+Gyn-12,婦人科がん,卵巣がん,dose-dense TC(Weekly PTX+CBDCA)療法,CBDCA,,6,AUC,1,回,21,日,,,,774,534
+Gyn-13,婦人科がん,卵巣がん,"TC（PTX＋CBDCA） ＋BV 療法,（1コース目）",PTX,,175,mg/m^2,1,回,21,日,,,,777-①,535
+Gyn-13,婦人科がん,卵巣がん,"TC（PTX＋CBDCA） ＋BV 療法,（1コース目）",CBDCA,,6,AUC,1,回,21,日,,,,777-①,536
+Gyn-14,婦人科がん,卵巣がん,"TC（PTX＋CBDCA） ＋BV 療法,（2～6コース目）",PTX,,175,mg/m^2,1,回,21,日,,,,777-②,537
+Gyn-14,婦人科がん,卵巣がん,"TC（PTX＋CBDCA） ＋BV 療法,（2～6コース目）",CBDCA,,6,AUC,1,回,21,日,,,,777-②,538
+Gyn-14,婦人科がん,卵巣がん,"TC（PTX＋CBDCA） ＋BV 療法,（2～6コース目）",BV,,15,mg/kg,1,回,21,日,,,,777-②,539
+Gyn-15,婦人科がん,卵巣がん,"TC（PTX＋CBDCA） ＋BV 療法,（7～22コース目以降）",BV,,15,mg/kg,1,回,21,日,,,,777-③,540
+Gyn-16,婦人科がん,卵巣がん,DC(DTX+CBDCA)療法,DTX,,75,mg/m^2,1,回,28,日,,,,781,541
+Gyn-16,婦人科がん,卵巣がん,DC(DTX+CBDCA)療法,CBDCA,,5,AUC,1,回,28,日,,,,781,542
+Gyn-17,婦人科がん,卵巣がん,Olaparib+BV療法,BV,,15,mg/kg,1,回,21,日,,,,784,543
+Gyn-17,婦人科がん,卵巣がん,Olaparib+BV療法,OLAPAR,,300,mg,42,回,21,日,,,,784,544
+Gyn-18,婦人科がん,卵巣がん,GC（GEM＋CBDCA） ＋BV 療法,GEM,,1000,mg/m^2,2,回,21,日,,,,787,545
+Gyn-18,婦人科がん,卵巣がん,GC（GEM＋CBDCA） ＋BV 療法,CBDCA,,4,AUC,1,回,21,日,,,,787,546
+Gyn-18,婦人科がん,卵巣がん,GC（GEM＋CBDCA） ＋BV 療法,BV,,15,mg/kg,1,回,21,日,,,,787,547
+Gyn-18,婦人科がん,卵巣がん,GC（GEM＋CBDCA） ＋BV 療法,BV,,15,mg/kg,1,回,21,日,,,,787,548
+Gyn-19,婦人科がん,卵巣がん,PLD＋CBDCA＋BV 療法,PLD,,30,mg/m^2,1,回,28,日,,,,790,549
+Gyn-19,婦人科がん,卵巣がん,PLD＋CBDCA＋BV 療法,CBDCA,,5,AUC,1,回,28,日,,,,790,550
+Gyn-19,婦人科がん,卵巣がん,PLD＋CBDCA＋BV 療法,BV,,10,mg/kg,2,回,28,日,,,,790,551
+Gyn-19,婦人科がん,卵巣がん,PLD＋CBDCA＋BV 療法,BV,,15,mg/kg,1,回,21,日,,,,790,552
+Gyn-2,婦人科がん,子宮頸がん,TP(PTX+CDDP)療法,PTX,,135,mg/m^2,1,回,21,日,,,,747-①,511
+Gyn-2,婦人科がん,子宮頸がん,TP(PTX+CDDP)療法,CDDP,,50,mg/m^2,1,回,21,日,,,,747-①,512
+Gyn-20,婦人科がん,卵巣がん,Olaparib単独療法※100mgは使用しない,OLAPAR,,300,mg,2,回,1,日,,,,794,553
+Gyn-21,婦人科がん,卵巣がん,Niraparib単独投与,NIRAPA,,200,mg,1,回,1,日,,,,798,554
+Gyn-22,婦人科がん,卵巣がん,CPT-11単独療法,CPT-11,,100,mg/m^2,3,回,28,日,,,,802,555
+Gyn-23,婦人科がん,卵巣がん,PLD＋BV 療法,PLD,,50,mg/m^2,1,回,28,日,,,,805,556
+Gyn-23,婦人科がん,卵巣がん,PLD＋BV 療法,BV,,10,mg/kg,2,回,28,日,,,,805,557
+Gyn-24,婦人科がん,卵巣がん,GEM単独療法,GEM,,1000,mg/m^2,3,回,28,日,,,,809,558
+Gyn-25,婦人科がん,卵巣がん,ETP 単独療法,ETP,,50,mg/m^2,21,回,28,日,,,,812,559
+Gyn-3,婦人科がん,子宮頸がん,TP(PTX+CDDP)＋BV療法,PTX,,135,mg/m^2,1,回,21,日,,,,747-②,513
+Gyn-3,婦人科がん,子宮頸がん,TP(PTX+CDDP)＋BV療法,CDDP,,50,mg/m^2,1,回,21,日,,,,747-②,514
+Gyn-3,婦人科がん,子宮頸がん,TP(PTX+CDDP)＋BV療法,BV,,15,mg/kg,1,,21,,,,,747-②,515
+Gyn-4,婦人科がん,子宮頸がん,TC(PTX+CBDCA)療法,PTX,,175,mg/m^2,1,回,21,日,,,,752,516
+Gyn-4,婦人科がん,子宮頸がん,TC(PTX+CBDCA)療法,CBDCA,,5,AUC,1,回,21,日,,,,752,517
+Gyn-5,婦人科がん,子宮頸がん,TC（PTX＋CBDCA）＋Pembrolizumab＋BV 療法,PTX,,175,mg/m^2,1,回,21,日,,,,756,518
+Gyn-5,婦人科がん,子宮頸がん,TC（PTX＋CBDCA）＋Pembrolizumab＋BV 療法,CBDCA,,5,AUC,1,回,21,日,,,,756,519
+Gyn-5,婦人科がん,子宮頸がん,TC（PTX＋CBDCA）＋Pembrolizumab＋BV 療法,PEMBRO,,200,mg,1,回,21,日,,,,756,520
+Gyn-5,婦人科がん,子宮頸がん,TC（PTX＋CBDCA）＋Pembrolizumab＋BV 療法,BV,,15,mg/kg,1,回,21,日,,,,756,521
+Gyn-6,婦人科がん,子宮頸がん,Cemiplimab 単独療法,CEMIPI,,350,mg,1,回,21,日,,,,759,522
+Gyn-7,婦人科がん,子宮頸がん,AP(DXR+CDDP)療法,DXR,,60,mg/m^2,1,回,21,日,,,,764,523
+Gyn-7,婦人科がん,子宮頸がん,AP(DXR+CDDP)療法,CDDP,,50,mg/m^2,1,回,21,日,,,,764,524
+Gyn-8,婦人科がん,子宮頸がん,Pembrolizumab＋Lenvatinib 療法（3週ごと）,PEMBRO,,200,mg,1,回,21,日,,,,768-①,525
+Gyn-8,婦人科がん,子宮頸がん,Pembrolizumab＋Lenvatinib 療法（3週ごと）,LENVAT,,20,mg,21,回,21,日,,,,768-①,526
+Gyn-9,婦人科がん,子宮頸がん,Pembrolizumab＋Lenvatinib 療法（6週ごと）,PEMBRO,,400,mg,1,回,21,日,,,,768-②,527
+Gyn-9,婦人科がん,子宮頸がん,Pembrolizumab＋Lenvatinib 療法（6週ごと）,LENVAT,,20,mg,21,回,21,日,,,,768-②,528
+H01,造血器腫瘍,慢性骨髄性白血病,Imatinib単独療法（慢性期）,IMATIN,PO,600,mg,1,回,1,日,,,,944-①,622
+H02,造血器腫瘍,慢性骨髄性白血病,Imatinib単独療法（移行期または急性期）,IMATIN,PO,800,mg,1,回,1,日,,,,944-②,623
+H03,造血器腫瘍,慢性骨髄性白血病,Dasatinib単独療法（慢性期）,DASATI,PO,140,mg,1,回,1,日,,,,948-①,624
+H04,造血器腫瘍,慢性骨髄性白血病,Dasatinib単独療法（移行期または急性期）,DASATI,PO,90,mg,1,回,1,日,,,,948-②,625
+H05,造血器腫瘍,慢性骨髄性白血病,Nilotinib単独療法（初発の慢性期）,NILOTI,PO,300,mg,2,回,1,日,,,,952-①,626
+H06,造血器腫瘍,慢性骨髄性白血病,Nilotinib単独療法（IMATINIV抵抗性の移行期または急性期）,NILOTI,PO,400,mg,2,回,1,日,,,,952-②,627
+H07,造血器腫瘍,慢性骨髄性白血病,Bosutinib単独投与（初発の慢性期）,BOSUTI,PO,600,mg,1,回,1,日,,,,958-①,628
+H08,造血器腫瘍,慢性骨髄性白血病,Bosutinib単独投与（二次治療）,BOSUTI,PO,600,mg,1,回,1,日,,,,958-②,629
+H09,造血器腫瘍,慢性骨髄性白血病,Ponatinib単独療法,PONATI,PO,45,mg,1,回,1,日,,,,964,630
+H10,造血器腫瘍,慢性骨髄性白血病,Asciminib 単独療法,ASIMI,PO,40,mg,2,回,1,日,,,,970,631
+H11,造血器腫瘍,慢性骨髄性白血病,Azacitidine単独療法,AZACIT,IV,75,mg/m^2,7,回,28,日,,,,974,632
+H12,造血器腫瘍,慢性骨髄性白血病,Lenalidomide単独療法,LENALI,PO,10,mg,1,回,28,日,,,,977,633
+H13,造血器腫瘍,多発性骨髄腫,BLd(Bortezomib+Lenalidomide+Dexamethasone)療法,BORTEZ,SC/IV,1,mg/m^2,4,回,21,日,,,,980,634
+H13,造血器腫瘍,多発性骨髄腫,BLd(Bortezomib+Lenalidomide+Dexamethasone)療法,LENALI,,25,mg,14,回,21,日,,,,980,635
+H13,造血器腫瘍,多発性骨髄腫,BLd(Bortezomib+Lenalidomide+Dexamethasone)療法,DEXAME,,20,mg,8,回,21,日,,,,980,636
+H14,造血器腫瘍,多発性骨髄腫,VDC(Bortezomib+CPA+Dexamethasone)療法,BORTEZ,,1,mg/m^2,4,回,21,日,,,,984,637
+H14,造血器腫瘍,多発性骨髄腫,VDC(Bortezomib+CPA+Dexamethasone)療法,CPA,,500,mg/m^2,2,回,21,日,,,,984,638
+H14,造血器腫瘍,多発性骨髄腫,VDC(Bortezomib+CPA+Dexamethasone)療法,DEXAME,,40,mg,3,回,21,日,,,,984,639
+H15,造血器腫瘍,多発性骨髄腫,Bd(Bortezomib+Dexamethasone)療法、移植適応のある初発の導入療法,BORTEZ,,1,mg/m^2,4,回,21,日,,,,988-①,640
+H15,造血器腫瘍,多発性骨髄腫,Bd(Bortezomib+Dexamethasone)療法、移植適応のある初発の導入療法,DEXAME,,40,mg,8,回,21,日,,,,988-①,641
+H16,造血器腫瘍,多発性骨髄腫,Bd(Bortezomib+Dexamethasone)療法、再発・再燃・難治性の救護療法,BORTEZ,,1,mg/m^2,4,回,21,日,,,,988-②,642
+H16,造血器腫瘍,多発性骨髄腫,Bd(Bortezomib+Dexamethasone)療法、再発・再燃・難治性の救護療法,DEXAME,,40,mg,8,回,21,日,,,,988-②,643
+H17,造血器腫瘍,多発性骨髄腫,Ld(Lenalidomide+Dexamethasone)療法、再発または難治性1～4コース目,LENALI,,25,mg,21,回,28,日,,,,993-①,644
+H17,造血器腫瘍,多発性骨髄腫,Ld(Lenalidomide+Dexamethasone)療法、再発または難治性1～4コース目,DEXAME,,40,mg,12,回,28,日,,,,993-①,645
+H18,造血器腫瘍,多発性骨髄腫,Ld(Lenalidomide+Dexamethasone)療法再発または難治性5コース目以降,LENVAT,,25,mg,21,回,28,日,,,,993-②,646
+H18,造血器腫瘍,多発性骨髄腫,Ld(Lenalidomide+Dexamethasone)療法再発または難治性5コース目以降,DEXAME,,40,mg,4,回,28,日,,,,993-②,647
+H19,造血器腫瘍,多発性骨髄腫,Ld(Lenalidomide+Dexamethasone)療法未治療,LENVAT,,25,mg,21,回,28,日,,,,993-③,648
+H19,造血器腫瘍,多発性骨髄腫,Ld(Lenalidomide+Dexamethasone)療法未治療,DEXAME,,40,mg,4,回,28,日,,,,993-③,649
+H20,造血器腫瘍,多発性骨髄腫,DMPB（Daratumumab＋L-PAM＋PSL＋Bortezomib）療法１コース目,DARATU,SC,1800,mg,6,回,42,日,,,,999-①,650
+H20,造血器腫瘍,多発性骨髄腫,DMPB（Daratumumab＋L-PAM＋PSL＋Bortezomib）療法１コース目,BORTEZ,SC,1,mg/m^2,8,回,42,日,,,,999-①,651
+H20,造血器腫瘍,多発性骨髄腫,DMPB（Daratumumab＋L-PAM＋PSL＋Bortezomib）療法１コース目,L-PAM,PO,9,mg/m^2,4,回,42,日,,,,999-①,652
+H20,造血器腫瘍,多発性骨髄腫,DMPB（Daratumumab＋L-PAM＋PSL＋Bortezomib）療法１コース目,PSL,PO,60,mg/m^2,4,回,42,日,,,,999-①,653
+H21,造血器腫瘍,多発性骨髄腫,DMPB（Daratumumab＋L-PAM＋PSL＋Bortezomib）療法2～9コース目,DARATU,SC,1800,mg,2,回,42,日,,,,999-②,654
+H21,造血器腫瘍,多発性骨髄腫,DMPB（Daratumumab＋L-PAM＋PSL＋Bortezomib）療法2～9コース目,BORTEZ,SC,1,mg/m^2,4,回,42,日,,,,999-②,655
+H21,造血器腫瘍,多発性骨髄腫,DMPB（Daratumumab＋L-PAM＋PSL＋Bortezomib）療法2～9コース目,L-PAM,PO,9,mg/m^2,4,回,42,日,,,,999-②,656
+H22,造血器腫瘍,多発性骨髄腫,DMPB（Daratumumab＋L-PAM＋PSL＋Bortezomib）療法10コース目,PSL,PO,60,mg/m^2,3,回,42,日,,,,999-③,657
+H22,造血器腫瘍,多発性骨髄腫,DMPB（Daratumumab＋L-PAM＋PSL＋Bortezomib）療法10コース目,PSL,PO,60,mg/m^2,1,回,28,日,,,,999-③,658
+H23,造血器腫瘍,多発性骨髄腫,DBd(Daratumumab+Bortezomib+Dexamethasone)療法1～3コース目,DARATU,SC,1800,mg,1,回,21,日,,,,1006-①,659
+H23,造血器腫瘍,多発性骨髄腫,DBd(Daratumumab+Bortezomib+Dexamethasone)療法1～3コース目,BORTEZ,SC,1,mg/m^2,4,回,21,日,,,,1006-①,660
+H23,造血器腫瘍,多発性骨髄腫,DBd(Daratumumab+Bortezomib+Dexamethasone)療法1～3コース目,DEXAME,IV/PO,20,mg,8,回,21,日,,,,1006-①,661
+H24,造血器腫瘍,多発性骨髄腫,DBd(Daratumumab+Bortezomib+Dexamethasone)療法4～8コース目,DARATU,SC,1800,mg,1,回,21,日,,,,1006-②,662
+H24,造血器腫瘍,多発性骨髄腫,DBd(Daratumumab+Bortezomib+Dexamethasone)療法4～8コース目,BORTEZ,SC,1,mg/m^2,4,回,21,日,,,,1006-②,663
+H24,造血器腫瘍,多発性骨髄腫,DBd(Daratumumab+Bortezomib+Dexamethasone)療法4～8コース目,DEXAME,IV/PO,20,mg,8,回,21,日,,,,1006-②,664
+H25,造血器腫瘍,多発性骨髄腫,DBd(Daratumumab+Bortezomib+Dexamethasone)療法9コース目以降,DARATU,SC,1800,mg,1,回,28,日,,,,1006-③,665
+H26,造血器腫瘍,多発性骨髄腫,PBd(Pomalidomide+Bortezomib+Dexamethasone)療法1～8コース目,DEXAME,PO,20,mg,8,回,21,日,,,,1012-①,666
+H26,造血器腫瘍,多発性骨髄腫,PBd(Pomalidomide+Bortezomib+Dexamethasone)療法1～8コース目,POMALI,PO,4,mg,14,回,21,日,,,,1012-①,667
+H26,造血器腫瘍,多発性骨髄腫,PBd(Pomalidomide+Bortezomib+Dexamethasone)療法1～8コース目,BORTEZ,SC,1,mg/m^2,4,回,21,日,,,,1012-①,668
+H26,造血器腫瘍,多発性骨髄腫,PBd(Pomalidomide+Bortezomib+Dexamethasone)療法1～8コース目,DEXAME,PO,20,mg,4,回,21,日,,,,1012-①,669
+H27,造血器腫瘍,多発性骨髄腫,PBd(Pomalidomide+Bortezomib+Dexamethasone)療法9コース目以降,POMALI,PO,4,mg,14,回,21,日,,,,1012-②,670
+H27,造血器腫瘍,多発性骨髄腫,PBd(Pomalidomide+Bortezomib+Dexamethasone)療法9コース目以降,BORTEZ,SC,1,mg/m^2,2,回,21,日,,,,1012-②,671
+H27,造血器腫瘍,多発性骨髄腫,PBd(Pomalidomide+Bortezomib+Dexamethasone)療法9コース目以降,DEXAME,SC,20,mg/m^2,4,回,21,日,,,,1012-②,672
+H28,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法1～2コース目,DARATU,SC,1800,mg,4,回,28,日,,,,1017-①,673
+H28,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法1～2コース目,LENALI,PO,25,mg,21,回,28,日,,,,1017-①,674
+H28,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法1～2コース目,DEXAME,IV／PO,20,mg,8,回,28,日,,,,1017-①,675
+H29,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法3～6コース目,DARATU,SC,1800,mg,2,回,28,日,,,,1017-②,676
+H29,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法3～6コース目,LENALI,PO,25,mg,21,回,28,日,,,,1017-②,677
+H29,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法3～6コース目,DEXAME,IV／PO,20,mg,4,回,28,日,,,,1017-②,678
+H29,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法3～6コース目,DEXAME,IV／PO,40,mg,2,回,28,日,,,,1017-②,679
+H30,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法7コース目以降,DARATU,SC,1800,mg,1,回,28,日,,,,1017-③,680
+H30,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法7コース目以降,LENALI,PO,25,mg,21,回,28,日,,,,1017-③,681
+H30,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法7コース目以降,DEXAME,IV／PO,20,mg,2,回,28,日,,,,1017-③,682
+H30,造血器腫瘍,多発性骨髄腫,DLd(Daratumumab+Lenalidomide+Dexamethasone)療法7コース目以降,DEXAME,IV／PO,40,mg,3,回,28,日,,,,1017-③,683
+H31,造血器腫瘍,多発性骨髄腫,"ELd(Elotuzumab+Lenalidomide+Dexamethasone)療法1,2コース目",ELOTUZ,IV,10,mg/kg,4,回,28,日,,,,1024-①,684
+H31,造血器腫瘍,多発性骨髄腫,"ELd(Elotuzumab+Lenalidomide+Dexamethasone)療法1,2コース目",LENALI,PO,25,mg,21,回,28,日,,,,1024-①,685
+H31,造血器腫瘍,多発性骨髄腫,"ELd(Elotuzumab+Lenalidomide+Dexamethasone)療法1,2コース目",DEXAME,PO,28,mg,4,回,28,日,,,,1024-①,686
+H31,造血器腫瘍,多発性骨髄腫,"ELd(Elotuzumab+Lenalidomide+Dexamethasone)療法1,2コース目",DEXAME,IV,8,mg,4,回,28,日,,,,1024-①,687
+H32,造血器腫瘍,多発性骨髄腫,ELd(Elotuzumab+Lenalidomide+Dexamethasone)療法、3コース目以降,ELOTUZ,IV,10,mg/kg,2,回,28,日,,,,1024-②,688
+H32,造血器腫瘍,多発性骨髄腫,ELd(Elotuzumab+Lenalidomide+Dexamethasone)療法、3コース目以降,LENALI,PO,25,mg,21,回,28,日,,,,1024-②,689
+H32,造血器腫瘍,多発性骨髄腫,ELd(Elotuzumab+Lenalidomide+Dexamethasone)療法、3コース目以降,DEXAME,PO,28,mg,2,回,28,日,,,,1024-②,690
+H32,造血器腫瘍,多発性骨髄腫,ELd(Elotuzumab+Lenalidomide+Dexamethasone)療法、3コース目以降,DEXAME,IV,8,mg,2,回,28,日,,,,1024-②,691
+H32,造血器腫瘍,多発性骨髄腫,ELd(Elotuzumab+Lenalidomide+Dexamethasone)療法、3コース目以降,DEXAME,PO,40,mg,2,回,28,日,,,,1024-②,692
+H33,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法１コース目,CARFIL,IV,20,mg/m^2,2,回,28,日,,,,1029-①,693
+H33,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法１コース目,CARFIL,IV,27,mg/m^2,4,回,28,日,,,,1029-①,694
+H33,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法１コース目,LENALI,PO,25,mg,21,回,28,日,,,,1029-①,695
+H33,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法１コース目,DEXAME,PO,40,mg,4,回,28,日,,,,1029-①,696
+H34,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法2～12コース目,CARFIL,IV,27,mg/m^2,6,回,28,日,,,,1029-②,697
+H34,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法2～12コース目,LENALI,PO,25,mg,21,回,28,日,,,,1029-②,698
+H34,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法2～12コース目,DEXAME,PO,40,mg,4,回,28,日,,,,1029-②,699
+H35,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法13コース目以降,CARFIL,IV,27,mg/m^2,4,回,28,日,,,,1029-③,700
+H35,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法13コース目以降,LENALI,PO,25,mg,21,回,28,日,,,,1029-③,701
+H35,造血器腫瘍,多発性骨髄腫,KRd(Carfilzomib+Lenalidomide+Dexamethasone)療法13コース目以降,DEXAME,PO,40,mg,4,回,28,日,,,,1029-③,702
+H36,造血器腫瘍,多発性骨髄腫,IRd(Ixazomib+Lenalidomide+Dexamethasone)療法,IXAZOM,PO,4,mg,3,回,28,日,,,,1036,703
+H36,造血器腫瘍,多発性骨髄腫,IRd(Ixazomib+Lenalidomide+Dexamethasone)療法,LENALI,PO,25,mg,21,回,28,日,,,,1036,704
+H36,造血器腫瘍,多発性骨髄腫,IRd(Ixazomib+Lenalidomide+Dexamethasone)療法,DEXAME,PO,40,mg,4,回,28,日,,,,1036,705
+H37,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法1コース目,DARATU,SC,1800,mg,4,回,28,日,,,,1041-①,706
+H37,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法1コース目,CARFIL,IV,20,mg/m^2,2,回,28,日,,,,1041-①,707
+H37,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法1コース目,CARFIL,IV,56,mg/m^2,4,回,28,日,,,,1041-①,708
+H37,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法1コース目,DEXAME,IV/PO,20,mg,6,回,28,日,,,,1041-①,709
+H37,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法1コース目,DEXAME,IV/PO,40,mg,1,回,28,日,,,,1041-①,710
+H38,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法2コース目,DARATU,SC,1800,mg,1,回,28,日,,,,1041-②,711
+H38,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法2コース目,CARFIL,IV,56,mg/m^2,6,回,28,日,,,,1041-②,712
+H38,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法2コース目,DEXAME,IV/PO,20,mg,6,回,28,日,,,,1041-②,713
+H38,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法2コース目,DEXAME,IV/PO,40,mg,1,回,28,日,,,,1041-②,714
+H39,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法3～6コース目,DARATU,SC,1800,mg,2,回,28,日,,,,1041-③,715
+H39,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法3～6コース目,CARFIL,IV,56,mg/m^2,6,回,28,日,,,,1041-③,716
+H39,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法3～6コース目,DEXAME,IV/PO,20,mg,6,回,28,日,,,,1041-③,717
+H39,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法3～6コース目,DEXAME,IV/PO,40,mg,1,回,28,日,,,,1041-③,718
+H40,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法7コース目以降,DARATU,SC,1800,mg,1,回,28,日,,,,1041-④,719
+H40,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法7コース目以降,CARFIL,IV,56,mg/m^2,6,回,28,日,,,,1041-④,720
+H40,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法7コース目以降,DEXAME,IV/PO,20,mg,6,回,28,日,,,,1041-④,721
+H40,造血器腫瘍,多発性骨髄腫,DCd(Daratumumab+Carfilzomib+Dexamethasone)療法7コース目以降,DEXAME,IV/PO,40,mg,1,回,28,日,,,,1041-④,722
+H41,造血器腫瘍,多発性骨髄腫,IPd(Isatuximab+Pomalidomide+Dexamethasone)療法1コース目,ISATUX,IV,10,mg/kg,4,回,28,日,,,,1049-①,723
+H41,造血器腫瘍,多発性骨髄腫,IPd(Isatuximab+Pomalidomide+Dexamethasone)療法1コース目,POMALI,PO,4,mg,21,回,28,日,,,,1049-①,724
+H41,造血器腫瘍,多発性骨髄腫,IPd(Isatuximab+Pomalidomide+Dexamethasone)療法1コース目,DEXAME,IV/PO,40,mg,4,回,28,日,,,,1049-①,725
+H42,造血器腫瘍,多発性骨髄腫,IPd(Isatuximab+Pomalidomide+Dexamethasone)療法2コース目以降,ISATUX,IV,10,mg/kg,2,回,28,日,,,,1049-②,726
+H42,造血器腫瘍,多発性骨髄腫,IPd(Isatuximab+Pomalidomide+Dexamethasone)療法2コース目以降,POMALI,PO,4,mg,21,回,28,日,,,,1049-②,727
+H42,造血器腫瘍,多発性骨髄腫,IPd(Isatuximab+Pomalidomide+Dexamethasone)療法2コース目以降,DEXAME,IV/PO,40,mg,4,回,28,日,,,,1049-②,728
+H43,造血器腫瘍,多発性骨髄腫,Pd(Pomalidomide+Dexamethasone)療法,POMALI,PO,4,mg,21,回,28,日,,,,1054,729
+H43,造血器腫瘍,多発性骨髄腫,Pd(Pomalidomide+Dexamethasone)療法,DEXAME,PO,40,mg,4,回,28,日,,,,1054,730
+H44,造血器腫瘍,悪性リンパ腫,R-CHOP（Rituximab＋CPA＋DXR＋VCR＋PSL）療法,CPA,IV,750,mg/m^2,1,回,21,日,,,,1058,731
+H44,造血器腫瘍,悪性リンパ腫,R-CHOP（Rituximab＋CPA＋DXR＋VCR＋PSL）療法,DXR,IV,50,mg/m^2,1,回,21,日,,,,1058,732
+H44,造血器腫瘍,悪性リンパ腫,R-CHOP（Rituximab＋CPA＋DXR＋VCR＋PSL）療法,VCR,IV,1,mg/m^2,1,回,21,日,,,,1058,733
+H44,造血器腫瘍,悪性リンパ腫,R-CHOP（Rituximab＋CPA＋DXR＋VCR＋PSL）療法,PSL,PO,100,mg,5,回,21,日,,,,1058,734
+H44,造血器腫瘍,悪性リンパ腫,R-CHOP（Rituximab＋CPA＋DXR＋VCR＋PSL）療法,RITUXI,IV,375,mg/m^2,1,回,21,日,,,,1058,735
+H45,造血器腫瘍,悪性リンパ腫,Pola-R-CHP（Polatuzumab Vedotin＋Rituximab＋CPA＋DXR＋PSL）療法,RITUXI,IV,375,mg/m^2,1,回,21,日,,,,1064,736
+H45,造血器腫瘍,悪性リンパ腫,Pola-R-CHP（Polatuzumab Vedotin＋Rituximab＋CPA＋DXR＋PSL）療法,POLATU,IV,2,mg/kg,1,回,21,日,,,,1064,737
+H45,造血器腫瘍,悪性リンパ腫,Pola-R-CHP（Polatuzumab Vedotin＋Rituximab＋CPA＋DXR＋PSL）療法,CPA,IV,750,mg/m^2,1,回,21,日,,,,1064,738
+H45,造血器腫瘍,悪性リンパ腫,Pola-R-CHP（Polatuzumab Vedotin＋Rituximab＋CPA＋DXR＋PSL）療法,DXR,IV,50,mg/m^2,1,回,21,日,,,,1064,739
+H45,造血器腫瘍,悪性リンパ腫,Pola-R-CHP（Polatuzumab Vedotin＋Rituximab＋CPA＋DXR＋PSL）療法,PSL,PO,100,mg,5,回,21,日,,,,1064,740
+H46,造血器腫瘍,悪性リンパ腫,ESHAP(VP-16+mPSL+Ara-C+CDDP)+-Rituximab療法,ETP,IV,40,mg/m^2,4,回,21,日,,,,1070,741
+H46,造血器腫瘍,悪性リンパ腫,ESHAP(VP-16+mPSL+Ara-C+CDDP)+-Rituximab療法,mPSL,IV,500,mg,5,回,21,日,,,,1070,742
+H46,造血器腫瘍,悪性リンパ腫,ESHAP(VP-16+mPSL+Ara-C+CDDP)+-Rituximab療法,Ara-C,IV,2000,mg/m^2,1,回,21,日,,,,1070,743
+H46,造血器腫瘍,悪性リンパ腫,ESHAP(VP-16+mPSL+Ara-C+CDDP)+-Rituximab療法,CDDP,IV,25,mg/m^2,4,回,21,日,,,,1070,744
+H46,造血器腫瘍,悪性リンパ腫,ESHAP(VP-16+mPSL+Ara-C+CDDP)+-Rituximab療法,RITUXI,IV,375,mg/m^2,1,回,21,日,,,,1070,745
+H47,造血器腫瘍,悪性リンパ腫,ICE(IFM+CBDCA+VP-16)療法,IFM,IV,5000,mg/m^2,1,回,21,日,,,,1075-①,746
+H47,造血器腫瘍,悪性リンパ腫,ICE(IFM+CBDCA+VP-16)療法,CBDCA,IV,5,AUC,1,回,21,日,,,,1075-①,747
+H47,造血器腫瘍,悪性リンパ腫,ICE(IFM+CBDCA+VP-16)療法,ETP,IV,100,mg/m^2,3,回,21,日,,,,1075-①,748
+H48,造血器腫瘍,悪性リンパ腫,ICE(IFM+CBDCA+VP-16)+Rituximab療法,IFM,IV,5000,mg/m^2,1,回,21,日,,,,1075-②,749
+H48,造血器腫瘍,悪性リンパ腫,ICE(IFM+CBDCA+VP-16)+Rituximab療法,CBDCA,IV,5,AUC,1,回,21,日,,,,1075-②,750
+H48,造血器腫瘍,悪性リンパ腫,ICE(IFM+CBDCA+VP-16)+Rituximab療法,ETP,IV,100,mg/m^2,3,回,21,日,,,,1075-②,751
+H48,造血器腫瘍,悪性リンパ腫,ICE(IFM+CBDCA+VP-16)+Rituximab療法,RITUXI,IV,375,mg/m^2,1,回,21,日,,,,1075-②,752
+H49,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)療法,ETP,IV,50,mg/m^2,4,回,21,日,,,,1078-①,753
+H49,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)療法,VCR,IV,0,mg/m^2,4,回,21,日,,,,1078-①,754
+H49,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)療法,DXR,IV,10,mg/m^2,4,回,21,日,,,,1078-①,755
+H49,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)療法,CPA,IV,750,mg/m^2,1,回,21,日,,,,1078-①,756
+H49,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)療法,PSL,PO/IV,60,mg,10,回,21,日,,,,1078-①,757
+H50,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)+Rituximab療法,ETP,IV,50,mg/m^2,4,回,21,日,,,,1078-②,758
+H50,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)+Rituximab療法,VCR,IV,0,mg/m^2,4,回,21,日,,,,1078-②,759
+H50,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)+Rituximab療法,DXR,IV,10,mg/m^2,4,回,21,日,,,,1078-②,760
+H50,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)+Rituximab療法,CPA,IV,750,mg/m^2,1,回,21,日,,,,1078-②,761
+H50,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)+Rituximab療法,PSL,PO/IV,60,mg,10,回,21,日,,,,1078-②,762
+H50,造血器腫瘍,悪性リンパ腫,DA-EPOCH(VP-16+VCR+DXR+CPA+PSL)+Rituximab療法,RITUXI,IV,375,mg/m^2,1,回,21,日,,,,1078-②,763
+H51,造血器腫瘍,悪性リンパ腫,Pola-BR（Polatuzumab Vedotin＋Bendamustine＋Rituximab）療法,RITUXI,IV,375,mg/m^2,1,回,21,日,,,,1084,764
+H51,造血器腫瘍,悪性リンパ腫,Pola-BR（Polatuzumab Vedotin＋Bendamustine＋Rituximab）療法,POLATU,IV,2,mg/kg,1,回,21,日,,,,1084,765
+H51,造血器腫瘍,悪性リンパ腫,Pola-BR（Polatuzumab Vedotin＋Bendamustine＋Rituximab）療法,BENDAM,IV,90,mg/m^2,2,回,21,日,,,,1084,766
+H52,造血器腫瘍,悪性リンパ腫,Epcoritamab 単独療法（1コース目）,EPCORI,SC,0,mg,1,回,28,日,,,,1089-①,767
+H52,造血器腫瘍,悪性リンパ腫,Epcoritamab 単独療法（1コース目）,EPCORI,SC,1,mg,1,回,28,日,,,,1089-①,768
+H52,造血器腫瘍,悪性リンパ腫,Epcoritamab 単独療法（1コース目）,EPCORI,SC,48,mg,2,回,28,日,,,,1089-①,769
+H53,造血器腫瘍,悪性リンパ腫,Epcoritamab 単独療法（2～3コース目）,EPCORI,SC,48,mg,4,回,28,日,,,,1089-②,770
+H54,造血器腫瘍,悪性リンパ腫,Epcoritamab 単独療法（4～9コース目）,EPCORI,SC,48,mg,2,回,28,日,,,,1089-③,771
+H55,造血器腫瘍,悪性リンパ腫,Epcoritamab 単独療法（10コース目以降）,EPCORI,SC,48,mg,1,回,28,日,,,,1089-④,772
+H56,造血器腫瘍,悪性リンパ腫,ABVD(DXR+BLM+VLB+DTIC)療法,DXR,IV,25,mg/m^2,2,回,28,日,,,,1094,773
+H56,造血器腫瘍,悪性リンパ腫,ABVD(DXR+BLM+VLB+DTIC)療法,BLM,IV,10,mg/m^2,2,回,28,日,,,,1094,774
+H56,造血器腫瘍,悪性リンパ腫,ABVD(DXR+BLM+VLB+DTIC)療法,VLB,IV,6,mg/m^2,2,回,28,日,,,,1094,775
+H56,造血器腫瘍,悪性リンパ腫,ABVD(DXR+BLM+VLB+DTIC)療法,DTIC,IV,375,mg/m^2,2,回,28,日,,,,1094,776
+H57,造血器腫瘍,悪性リンパ腫,Brentuximab vedotin単独療法,BRENTU,IV,2,mg/kg,1,回,21,日,,,,1098,777
+H58,造血器腫瘍,悪性リンパ腫,Nivolumab単独療法2週ごと,NIVOLU,IV,240,mg,1,回,14,日,,,,1101-①,778
+H59,造血器腫瘍,悪性リンパ腫,Nivolumab単独療法4週ごと,NIVOLU,IV,480,mg,1,回,28,日,,,,1101-②,779
+H60,造血器腫瘍,悪性リンパ腫,Bendamustine単独療法,BENDAM,IV,120,mg/m^2,2,回,21,日,,,,1103-①,780
+H61,造血器腫瘍,悪性リンパ腫,Bendamustine+Rituximab療法,RITUXI,IV,375,mg/m^2,1,回,28,日,,,,1103-②,781
+H61,造血器腫瘍,悪性リンパ腫,Bendamustine+Rituximab療法,BENDAM,IV,90,mg/m^2,2,回,28,日,,,,1103-②,782
+H62,造血器腫瘍,悪性リンパ腫,Obinutuzumab+Bendamustine療法1コース目,BENDAM,IV,90,mg/m^2,2,回,28,日,,,,1107-①,783
+H62,造血器腫瘍,悪性リンパ腫,Obinutuzumab+Bendamustine療法1コース目,OBINUT,IV,1000,mg,3,回,28,日,,,,1107-①,784
+H63,造血器腫瘍,悪性リンパ腫,Obinutuzumab+Bendamustine療法2～6コース目,BENDAM,IV,90,mg/m^2,2,回,28,日,,,,1107-②,785
+H63,造血器腫瘍,悪性リンパ腫,Obinutuzumab+Bendamustine療法2～6コース目,OBINUT,IV,1000,mg,1,回,28,日,,,,1107-②,786
+H64,造血器腫瘍,悪性リンパ腫,Obinutuzumab+Bendamustine療法7コース目以降,OBINUT,IV,1000,mg,1,回,28,日,,,,1107-③,787
+H65,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法1コース目,OBINUT,IV,1000,mg/m^2,1,回,21,日,,,,1112-①,788
+H65,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法1コース目,CPA,IV,750,mg/m^2,1,回,21,日,,,,1112-①,789
+H65,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法1コース目,DXR,IV,50,mg/m^2,1,回,21,日,,,,1112-①,790
+H65,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法1コース目,VCR,IV,1,mg/m^2,1,回,21,日,,,,1112-①,791
+H65,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法1コース目,PSL,PO,100,mg,5,回,21,日,,,,1112-①,792
+H66,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法2～6コース目,OBINUT,IV,1000,mg/m^2,1,回,21,日,,,,1112-②,793
+H66,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法2～6コース目,CPA,IV,750,mg/m^2,1,回,21,日,,,,1112-②,794
+H66,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法2～6コース目,DXR,IV,50,mg/m^2,1,回,21,日,,,,1112-②,795
+H66,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法2～6コース目,VCR,IV,1,mg/m^2,1,回,21,日,,,,1112-②,796
+H66,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法2～6コース目,PSL,PO,100,mg,5,回,21,日,,,,1112-②,797
+H67,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法7～8コース目,OBINUT,IV,1000,mg/m^2,1,回,21,日,,,,1112-③,798
+H68,造血器腫瘍,悪性リンパ腫,Obinutuzumab+CHOP(CPA+DXR+VCR+PSL)療法9コース目以降,OBINUT,IV,1000,mg/m^2,1,回,21,日,,,,1112-④,799
+H69,造血器腫瘍,悪性リンパ腫,Rituximab+Lenalidomide療法１コース目,RITUXI,IV,375,mg/m^2,4,回,28,日,,,,1115-①,800
+H69,造血器腫瘍,悪性リンパ腫,Rituximab+Lenalidomide療法１コース目,LENALI,PO,20,mg,21,回,28,日,,,,1115-①,801
+H70,造血器腫瘍,悪性リンパ腫,Rituximab+Lenalidomide療法2～5コース目,RITUXI,IV,375,mg/m^2,1,回,28,日,,,,1115-②,802
+H70,造血器腫瘍,悪性リンパ腫,Rituximab+Lenalidomide療法2～5コース目,LENALI,PO,20,mg,21,回,28,日,,,,1115-②,803
+H71,造血器腫瘍,悪性リンパ腫,Rituximab+Lenalidomide療法6～12コース目,LENALI,PO,20,mg,21,回,28,日,,,,1115-③,804
+H72,造血器腫瘍,悪性リンパ腫,BV-CHP（Brentuximab Vedotin＋CPA＋DXR＋PSL）療法,BRENTU,IV,2,mg/kg,1,回,21,日,,,,1119,805
+H72,造血器腫瘍,悪性リンパ腫,BV-CHP（Brentuximab Vedotin＋CPA＋DXR＋PSL）療法,CPA,IV,750,mg/m^2,1,回,21,日,,,,1119,806
+H72,造血器腫瘍,悪性リンパ腫,BV-CHP（Brentuximab Vedotin＋CPA＋DXR＋PSL）療法,DXR,IV,50,mg/m^2,1,回,21,日,,,,1119,807
+H72,造血器腫瘍,悪性リンパ腫,BV-CHP（Brentuximab Vedotin＋CPA＋DXR＋PSL）療法,PSL,PO,100,mg,5,回,21,日,,,,1119,808
+H73,造血器腫瘍,悪性リンパ腫,Pralatrexate 単独療法,PRALAT,IV,30,mg/m^2,6,回,49,日,,,,1124,809
+H74,造血器腫瘍,悪性リンパ腫,Romidepsin単独療法,ROMIDE,IV,14,mg/m^2,3,回,28,日,,,,1128,810
+HBP-1,肝・胆・膵がん,肝細胞がん,Atezolizumab+BV療法,ATEZOL,,1200,mg,1,回,21,日,,,,648,463
+HBP-1,肝・胆・膵がん,肝細胞がん,Atezolizumab+BV療法,BV,,15,mg/kg,1,回,21,日,,,,648,464
+HBP-10,肝・胆・膵がん,胆道がん,GS(GEM+S-1)療法,GEM,,1000,mg/m^2,2,回,21,日,,,,678,476
+HBP-10,肝・胆・膵がん,胆道がん,GS(GEM+S-1)療法,S-1,,60,mg,14,回,21,日,,,,678,477
+HBP-10,肝・胆・膵がん,胆道がん,GS(GEM+S-1)療法,S-1,,80,mg,14,回,21,日,,,,678,478
+HBP-10,肝・胆・膵がん,胆道がん,GS(GEM+S-1)療法,S-1,,100,mg,14,回,21,日,,,,678,479
+HBP-11,肝・胆・膵がん,胆道がん,GCS(GEM+CDDP+S-1)療法,GEM,,1000,mg/m^2,1,回,14,日,,,,683,480
+HBP-11,肝・胆・膵がん,胆道がん,GCS(GEM+CDDP+S-1)療法,CDDP,,25,mg/m^2,1,回,14,日,,,,683,481
+HBP-11,肝・胆・膵がん,胆道がん,GCS(GEM+CDDP+S-1)療法,S-1,,40,mg/m^2,14,回,14,日,,,,683,482
+HBP-11,肝・胆・膵がん,胆道がん,GCS(GEM+CDDP+S-1)療法,S-1,,50,mg/m^2,14,回,14,日,,,,683,483
+HBP-11,肝・胆・膵がん,胆道がん,GCS(GEM+CDDP+S-1)療法,S-1,,60,mg/m^2,14,回,14,日,,,,683,484
+HBP-12,肝・胆・膵がん,胆道がん,S-1単独療法,S-1,,60,mg,56,回,42,日,,,,688,485
+HBP-13,肝・胆・膵がん,胆道がん,Pemigatinib単独療法,PEMIGA,,14,mg,14,回,21,日,,,,690,486
+HBP-14,肝・胆・膵がん,胆道がん,Futibatinib 単独療法,FUTIBA,,20,mg,1,回,1,日,,,,693,487
+HBP-15,肝・胆・膵がん,膵がん,GEM+S-1療法(術前）,GEM,,1000,mg/m^2,2,回,21,日,,,,697,488
+HBP-15,肝・胆・膵がん,膵がん,GEM+S-1療法(術前）,S-1,,60,mg/m^2,2,回,21,日,,,,697,489
+HBP-16,肝・胆・膵がん,膵がん,S-1単独療法,S-1,,60,mg/m^2,56,回,42,日,,,,701,490
+HBP-17,肝・胆・膵がん,膵がん,GEM単独療法,GEM,,1000,mg/m^2,3,回,28,日,,,,703,491
+HBP-18,肝・胆・膵がん,膵がん,GEM+nab-PTX療法,nab-P,,125,mg/m^2,3,回,28,日,,,,706,492
+HBP-18,肝・胆・膵がん,膵がん,GEM+nab-PTX療法,GEM,,1000,mg/m^2,3,回,28,日,,,,706,493
+HBP-19,肝・胆・膵がん,膵がん,FOLFIRINOX(L-OHP+CPT-11+5-FU+L-LV)療法,L-OHP,,85,mg/m^2,1,回,14,日,,,,710,494
+HBP-19,肝・胆・膵がん,膵がん,FOLFIRINOX(L-OHP+CPT-11+5-FU+L-LV)療法,L-LV,,200,mg/m^2,1,回,14,日,,,,710,495
+HBP-19,肝・胆・膵がん,膵がん,FOLFIRINOX(L-OHP+CPT-11+5-FU+L-LV)療法,CPT-11,,180,mg/m^2,1,回,14,日,,,,710,496
+HBP-19,肝・胆・膵がん,膵がん,FOLFIRINOX(L-OHP+CPT-11+5-FU+L-LV)療法,5-FU,,400,mg/m^2,1,回,14,日,,,,710,497
+HBP-19,肝・胆・膵がん,膵がん,FOLFIRINOX(L-OHP+CPT-11+5-FU+L-LV)療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,710,498
+HBP-2,肝・胆・膵がん,肝細胞がん,Durvalumab＋Tremelimumab 療法,TREME,,300,mg,1,回,28,日,,,,654,465
+HBP-2,肝・胆・膵がん,肝細胞がん,Durvalumab＋Tremelimumab 療法,DURVAL,,1500,mg,1,回,28,日,,,,654,466
+HBP-20,肝・胆・膵がん,膵がん,nal-IRI+5-FU+L-LV療法,nal-IRI,,70,mg/m^2,1,回,14,日,,,,716,499
+HBP-20,肝・胆・膵がん,膵がん,nal-IRI+5-FU+L-LV療法,L-LV,,200,mg/m^2,1,回,14,日,,,,716,500
+HBP-20,肝・胆・膵がん,膵がん,nal-IRI+5-FU+L-LV療法,5-FU,,2400,mg/m^2,1,回,14,日,,,,716,501
+HBP-21,肝・胆・膵がん,膵がん,Olaparib単独療法,OLAPAR,,300,mg,2,回,1,日,,,,720,502
+HBP-22,肝・胆・膵がん,膵神経内分泌腫瘍,Everolimus単独療法,EVEROL,,10,mg,1,回,1,日,,,,723,503
+HBP-23,肝・胆・膵がん,膵神経内分泌腫瘍,Sunitinib単独療法,SUNITI,,38,mg,1,回,1,日,,,,725,504
+HBP-24,肝・胆・膵がん,膵神経内分泌腫瘍,STZ+-DXR療法,DXR,,50,mg/m^2,2,回,42,日,,,,729,505
+HBP-24,肝・胆・膵がん,膵神経内分泌腫瘍,STZ+-DXR療法,STZ,,500,mg/m^2,5,回,42,日,,,,729,506
+HBP-25,肝・胆・膵がん,膵神経内分泌腫瘍,STZ+-5-FU療法,5-FU,,400,mg/m^2,5,回,42,日,,,,733,507
+HBP-25,肝・胆・膵がん,膵神経内分泌腫瘍,STZ+-5-FU療法,STZ,,500,mg/m^2,5,回,42,日,,,,733,508
+HBP-26,肝・胆・膵がん,膵神経内分泌腫瘍,Lutetium-oxodotreotide（177 Lu）（177 Lu-DOTATATE）単独療法,177Lu,,7,GBq,1,回,56,日,,,,737,509
+HBP-3,肝・胆・膵がん,肝細胞がん,Sorafenib単独療法,SORAFE,,400,mg,2,回,1,日,,,,656,467
+HBP-4,肝・胆・膵がん,肝細胞がん,"Lenvatinib単独療法,（体重60kg以上）",LENVAT,,12,mg,1,回,1,日,,,,658,468
+HBP-5,肝・胆・膵がん,肝細胞がん,Durvalumab 単独療法,DURVAL,,1500,mg,1,回,28,日,,,,663,469
+HBP-6,肝・胆・膵がん,肝細胞がん,Regorafenib単独療法,REGORA,,160,mg,21,回,28,日,,,,665,470
+HBP-7,肝・胆・膵がん,肝細胞がん,Ramucirumab単独療法,RAMUCI,,8,mg/kg,1,回,14,日,,,,667,471
+HBP-8,肝・胆・膵がん,肝細胞がん,Cabozantinib単独療法,CABOZAN,,60,mg,1,回,1,日,,,,670,472
+HBP-9,肝・胆・膵がん,胆道がん,GCD（GEM＋CDDP＋Durvalumab）療法,DURVAL,,1500,mg,1,回,21,日,,,,674,473
+HBP-9,肝・胆・膵がん,胆道がん,GCD（GEM＋CDDP＋Durvalumab）療法,GEM,,1000,mg/m^2,2,回,21,日,,,,674,474
+HBP-9,肝・胆・膵がん,胆道がん,GCD（GEM＋CDDP＋Durvalumab）療法,CDDP,,25,mg/m^2,2,回,21,日,,,,674,475
+HN1,頭頚部がん（甲状腺がんを含む）,頭頚部がん,DCF(DTX+CDDP+5-FU)導入化学療法,DTX,IV,75,mg/m^2,1,回,21,日,,,,1136,811
+HN1,頭頚部がん（甲状腺がんを含む）,頭頚部がん,DCF(DTX+CDDP+5-FU)導入化学療法,CDDP,IV,75,mg/m^2,1,回,21,日,,,,1136,812
+HN1,頭頚部がん（甲状腺がんを含む）,頭頚部がん,DCF(DTX+CDDP+5-FU)導入化学療法,5-FU,IV,750,mg/m^2,5,回,21,日,,,,1136,813
+HN10,頭頚部がん（甲状腺がんを含む）,頭頚部がん,"Pembrolizumab単独療法,（6週ごと）",PEMBRO,IV,400,mg,1,回,42,日,,,,1164-②,826
+HN11,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Pembrolizumab+FP（5-FU＋CDDP）療法,PEMBRO,IV,200,mg,1,回,21,日,,,,1167-①,827
+HN11,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Pembrolizumab+FP（5-FU＋CDDP）療法,CDDP,IV,100,mg/m^2,1,回,21,日,,,,1167-①,828
+HN11,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Pembrolizumab+FP（5-FU＋CDDP）療法,5-FU,IV,1000,mg/m^2,4,回,21,日,,,,1167-①,829
+HN12,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Pembrolizumab+CBDCA+5-FU療法,PEMBRO,IV,200,mg,1,回,21,日,,,,1167-②,830
+HN12,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Pembrolizumab+CBDCA+5-FU療法,CBDCA,IV,5,AUC,1,回,21,日,,,,1167-②,831
+HN12,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Pembrolizumab+CBDCA+5-FU療法,5-FU,IV,1000,mg/m^2,4,回,21,日,,,,1167-②,832
+HN13,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Cetuximab+FP（5-FU＋CDDP）療法,CETUXI,IV,250,mg/m^2,1,回,21,日,,,,1173－①,833
+HN13,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Cetuximab+FP（5-FU＋CDDP）療法,CDDP,IV,100,mg/m^2,1,回,21,日,,,,1173－①,834
+HN13,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Cetuximab+FP（5-FU＋CDDP）療法,5-FU,IV,1000,mg/m^2,4,回,21,日,,,,1173－①,835
+HN14,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Cetuximab+ CBDCA+5-FU療法,CETUXI,IV,250,mg/m^2,1,回,21,日,,,,1173－②,836
+HN14,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Cetuximab+ CBDCA+5-FU療法,CBDCA,IV,5,AUC,1,回,21,日,,,,1173－②,837
+HN14,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Cetuximab+ CBDCA+5-FU療法,5-FU,IV,1000,mg/m^2,4,回,21,日,,,,1173－②,838
+HN15,頭頚部がん（甲状腺がんを含む）,頭頚部がん,PTX＋Cetuximab 療法,CETUXI,IV,250,mg/m^2,1,回,7,日,,,,1178－①,839
+HN15,頭頚部がん（甲状腺がんを含む）,頭頚部がん,PTX＋Cetuximab 療法,PTX,IV,80,mg/m^2,1,回,7,日,,,,1178－①,840
+HN16,頭頚部がん（甲状腺がんを含む）,頭頚部がん,WeeklyPTX療法,PTX,IV,100,mg/m^2,6,回,49,日,,,,1178-②,841
+HN17,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Nivolumab単独療法,NIVOLU,IV,240,mg,1,回,14,日,,,,1182-①,842
+HN18,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Nivolumab単独療法,NIVOLU,IV,480,mg,1,回,28,日,,,,1182－②,843
+HN19,頭頚部がん（甲状腺がんを含む）,頭頚部がん,DTX単独療法,DTX,IV,60,mg/m^2,1,回,21,日,,,,1184,844
+HN2,頭頚部がん（甲状腺がんを含む）,頭頚部がん,"IC-PCE療法,（導入化学療法）",CETUXI,IV,250,mg/m^2,3,回,28,日,,,,1142-①,814
+HN2,頭頚部がん（甲状腺がんを含む）,頭頚部がん,"IC-PCE療法,（導入化学療法）",CBDCA,IV,2,AUC,4,回,28,日,,,,1142-①,815
+HN2,頭頚部がん（甲状腺がんを含む）,頭頚部がん,"IC-PCE療法,（導入化学療法）",PTX,IV,80,mg/m^2,4,回,28,日,,,,1142-①,816
+HN20,頭頚部がん（甲状腺がんを含む）,甲状腺がん,Lenvatinib単独療法,LENVAT,PO,24,mg,1,回,1,日,,,,1186,845
+HN3,頭頚部がん（甲状腺がんを含む）,頭頚部がん,"R/MーPCE療法,（再発・転移）",CETUXI,IV,250,mg/m^2,2,回,21,日,,,,1142-②,817
+HN3,頭頚部がん（甲状腺がんを含む）,頭頚部がん,"R/MーPCE療法,（再発・転移）",CBDCA,IV,3,AUC,2,回,21,日,,,,1142-②,818
+HN3,頭頚部がん（甲状腺がんを含む）,頭頚部がん,"R/MーPCE療法,（再発・転移）",PTX,IV,100,mg/m^2,2,回,21,日,,,,1142-②,819
+HN4,頭頚部がん（甲状腺がんを含む）,頭頚部がん,CDDP+RT(放射線)療法,CDDP,IV,100,mg/m^2,1,回,21,日,,,,1148-①,822
+HN5,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Weekly CDDP＋RT療法,CDDP,IV,40,mg/m^2,1,回,7,日,,,,1148-②,820
+HN6,頭頚部がん（甲状腺がんを含む）,頭頚部がん,CDDP（分割）+RT(放射線)療法,CDDP,IV,20,mg/m^2,4,回,21,日,,,,1148-③,821
+HN7,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Cetuximab+RT(放射線)療法,CETUXI,IV,250,mg/m^2,1,回,7,日,,,,1155,823
+HN8,頭頚部がん（甲状腺がんを含む）,頭頚部がん,Cetuximab Sarotalocan単独療法,CETSAR,IV,640,mg/m^2,1,回,28,日,,,,1160,824
+HN9,頭頚部がん（甲状腺がんを含む）,頭頚部がん,"Pembrolizumab単独療法,(3週ごと)",PEMBRO,IV,200,mg,1,回,21,日,,,,1164-①,825
+L01,肺がん,小細胞肺がん,PE（CDDP＋ETP）療法,CDDP,IV,80,mg/m^2,1,回,21,日,,,,24,1
+L01,肺がん,小細胞肺がん,PE（CDDP＋ETP）療法,ETP,IV,100,mg/m^2,3,回,21,日,,,,24,2
+L02,肺がん,小細胞肺がん,PI（CDDP＋CPT-11）療法,CDDP,IV,60,mg/m^2,1,回,28,日,,,,28,3
+L02,肺がん,小細胞肺がん,PI（CDDP＋CPT-11）療法,CPT-11,IV,60,mg/m^2,3,回,28,日,,,,28,4
+L03,肺がん,小細胞肺がん,CBDCA＋ETP 療法,CBDCA,IV,5,AUC,1,回,21,日,,,,32,5
+L03,肺がん,小細胞肺がん,CBDCA＋ETP 療法,ETP,IV,80,mg/m^2,3,回,21,日,,,,32,6
+L04,肺がん,小細胞肺がん,"Atezolizumab＋CBDCA＋ETP 療法,（1～4コース目のみ）",ATEZOL,IV,1200,mg,1,回,21,日,,,,35-①,7
+L04,肺がん,小細胞肺がん,"Atezolizumab＋CBDCA＋ETP 療法,（1～4コース目のみ）",CBDCA,IV,5,AUC,1,回,21,日,,,,35-①,8
+L04,肺がん,小細胞肺がん,"Atezolizumab＋CBDCA＋ETP 療法,（1～4コース目のみ）",ETP,IV,100,mg/m^2,3,回,21,日,,,,35-①,9
+L05,肺がん,小細胞肺がん,Atezolizumab＋CBDCA＋ETP 療法（5コース目以降）,ATEZOL,IV,1200,mg,1,回,21,日,,,,35-②,10
+L06,肺がん,小細胞肺がん,"Durvalumab＋CDDP ＋ETP 療法,（1～4コース目のみ）",DURVAL,IV,1500,mg,1,回,21,日,,,,44-①,11
+L06,肺がん,小細胞肺がん,"Durvalumab＋CDDP ＋ETP 療法,（1～4コース目のみ）",CDDP,IV,80,mg/m^2,1,回,21,日,,,,44-①,12
+L06,肺がん,小細胞肺がん,"Durvalumab＋CDDP ＋ETP 療法,（1～4コース目のみ）",ETP,IV,100,mg/m^2,3,回,21,日,,,,44-①,13
+L07,肺がん,小細胞肺がん,Durvalumab＋CDDP ＋ETP 療法（5コース目以降）,DURVAL,IV,1500,mg,1,回,21,日,,,,44-②,14
+L08,肺がん,小細胞肺がん,"Durvalumab＋CBDCA＋ETP 療法,（1～4コース目のみ）",DURVAL,IV,1500,mg,1,回,21,日,,,,44-③,15
+L08,肺がん,小細胞肺がん,"Durvalumab＋CBDCA＋ETP 療法,（1～4コース目のみ）",CBDCA,IV,6,AUC,1,回,21,日,,,,44-③,16
+L08,肺がん,小細胞肺がん,"Durvalumab＋CBDCA＋ETP 療法,（1～4コース目のみ）",ETP,IV,100,mg/m^2,3,回,21,日,,,,44-③,17
+L09,肺がん,小細胞肺がん,Durvalumab＋CBDCA＋ETP 療法（5コース目以降）,DURVAL,IV,1500,mg,1,回,21,日,,,,44-④,18
+L10,肺がん,小細胞肺がん,AMR 単独療法,AMR,IV,40,mg/m^2,3,回,21,日,,,,50,19
+L100,肺がん,非小細胞肺がん,Dabrafenib＋Trametinib 療法,DABRAF,,150,mg,2,回,1,日,,,,251,216
+L100,肺がん,非小細胞肺がん,Dabrafenib＋Trametinib 療法,TRAMET,,2,mg,1,回,1,日,,,,251,217
+L101,肺がん,非小細胞肺がん,Larotrectinib 単独療法,LAROTRE,,100,mg,2,回,1,日,,,,255,218
+L102,肺がん,非小細胞肺がん,Tepotinib 単独療法,TEPOTI,,500,mg,1,回,1,日,,,,258,219
+L103,肺がん,非小細胞肺がん,Capmatinib 単独療法,CAPMAT,,400,mg,2,回,1,日,,,,261,220
+L104,肺がん,非小細胞肺がん,Gumarontinib 単独療法,GUMARON,,300,mg,2,回,1,日,,,,265,221
+L105,肺がん,非小細胞肺がん,Selpercatinib 単独療法,SELPERCA,,160,mg,2,回,1,日,,,,268,222
+L106,肺がん,非小細胞肺がん,Sotorasib 単独療法,SOTORA,,960,mg,2,回,1,日,,,,273,223
+L107,肺がん,非小細胞肺がん,Trastuzumab Deruxtecan 単独療法,T-DXd,,5,mg/kg,1,回,21,日,,,,276,224
+L108,肺がん,悪性胸膜中皮腫,Nivolumab＋Ipilimumab 療法,NIVOLU,,240,mg,3,回,42,日,,,,278-①,225
+L108,肺がん,悪性胸膜中皮腫,Nivolumab＋Ipilimumab 療法,IPILIM,,1,mg/kg,1,回,42,日,,,,278-①,226
+L109,肺がん,悪性胸膜中皮腫,Nivolumab＋Ipilimumab 療法,NIVOLU,,360,mg,2,回,42,日,,,,278-②,227
+L109,肺がん,悪性胸膜中皮腫,Nivolumab＋Ipilimumab 療法,IPILIM,,1,mg/kg,1,回,42,日,,,,278-②,228
+L11,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋PTX 療法,NIVOLU,IV,360,mg,1,回,21,日,,,,52,20
+L11,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋PTX 療法,CBDCA,IV,5,AUC,1,回,21,日,,,,52,21
+L11,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋PTX 療法,PTX,IV,175,mg/m^2,1,回,21,日,,,,52,22
+L11,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋PTX 療法,PTX,IV,200,mg/m^2,1,回,21,日,,,,52,23
+L110,肺がん,悪性胸膜中皮腫,CDDP＋Pemetrexed 療法,CDDP,IV,75,mg/m^2,1,回,21,日,,,,280,229
+L110,肺がん,悪性胸膜中皮腫,CDDP＋Pemetrexed 療法,PEMETR,IV,500,mg/m^2,1,回,21,日,,,,280,230
+L111,肺がん,悪性胸膜中皮腫,Nivolumab 単独療法、２週ごと,NIVOLU,IV,240,mg,1,回,14,日,,,,282-①,231
+L112,肺がん,悪性胸膜中皮腫,Nivolumab 単独療法、４週ごと,NIVOLU,IV,480,mg,1,回,28,日,,,,282-②,232
+L113,肺がん,胸腺がん,Lenvatinib 単独療法,LENVAT,PO,24,mg,1,回,1,日,,,,284,233
+L114,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（1コース目）",NIVOLU,IV,360,mg,2,回,42,日,,,,98-②,72
+L114,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（1コース目）",IPILIM,IV,1,mg/kg,1,回,42,日,,,,98-②,73
+L114,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（1コース目）",PEMETR,IV,500,mg/m^2,1,回,42,日,,,,98-②,74
+L114,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（1コース目）",CBDCA,IV,6,AUC,1,回,42,日,,,,98-②,75
+L12,肺がん,非小細胞肺がん,Nivolumab＋CDDP＋GEM療法,CDDP,IV,75,mg/m^2,1,回,21,日,,,,55-①,24
+L12,肺がん,非小細胞肺がん,Nivolumab＋CDDP＋GEM療法,GEM,IV,1250,mg/m^2,2,回,21,日,,,,55-①,25
+L12,肺がん,非小細胞肺がん,Nivolumab＋CDDP＋GEM療法,NIVOLU,IV,360,mg,1,回,21,日,,,,55-①,26
+L13,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋GEM療法,CBDCA,IV,5,AUC,1,回,21,日,,,,55-②,27
+L13,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋GEM療法,GEM,IV,1250,mg/m^2,2,回,21,日,,,,55-②,28
+L13,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋GEM療法,NIVOLU,IV,360,mg,1,回,21,日,,,,55-②,29
+L14,肺がん,非小細胞肺がん,Nivolumab＋CDDP＋Pemetrexed 療法,CDDP,IV,75,mg/m^2,1,回,21,日,,,,60-①,30
+L14,肺がん,非小細胞肺がん,Nivolumab＋CDDP＋Pemetrexed 療法,PEMETR,IV,500,mg/m^2,1,回,21,日,,,,60-①,31
+L14,肺がん,非小細胞肺がん,Nivolumab＋CDDP＋Pemetrexed 療法,NIVOLU,IV,360,mg,1,回,21,日,,,,60-①,32
+L15,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋Pemetrexed 療法,CBDCA,IV,6,AUC,1,回,21,日,,,,61-②,33
+L15,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋Pemetrexed 療法,PEMETR,IV,500,mg/m^2,1,回,21,日,,,,61-②,34
+L15,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋Pemetrexed 療法,NIVOLU,IV,360,mg,1,回,21,日,,,,61-②,35
+L16,肺がん,非小細胞肺がん,NP（VNR＋CDDP）療法,CDDP,IV,80,mg/m^2,1,回,21,日,,,,66-①,36
+L16,肺がん,非小細胞肺がん,NP（VNR＋CDDP）療法,VNR,IV,25,mg/m^2,2,回,21,日,,,,66-①,37
+L17,肺がん,非小細胞肺がん,NP（VNR＋CDDP）療法（放射線療法併用時）,CDDP,IV,80,mg/m^2,1,回,28,日,,,,66-②,38
+L17,肺がん,非小細胞肺がん,NP（VNR＋CDDP）療法（放射線療法併用時）,VNR,IV,20,mg/m^2,2,回,28,日,,,,66-②,39
+L18,肺がん,非小細胞肺がん,CBDCA＋RT（放射線）療法,CBDCA,IV,30,mg/m^2,5,回,7,日,,,,70,40
+L19,肺がん,非小細胞肺がん,Durvalumab 単独療法,DURVAL,IV,1500,mg,1,回,28,日,,,,72,41
+L20,肺がん,非小細胞肺がん,Atezolizumab＋CBDCA＋Pemetrexed 療法,CBDCA,IV,6,AUC,1,回,21,日,,,,76-①,42
+L20,肺がん,非小細胞肺がん,Atezolizumab＋CBDCA＋Pemetrexed 療法,PEMETR,IV,500,mg/m^2,1,回,21,日,,,,76-①,43
+L20,肺がん,非小細胞肺がん,Atezolizumab＋CBDCA＋Pemetrexed 療法,ATEZOL,IV,1200,mg,1,回,21,日,,,,76-①,44
+L21,肺がん,非小細胞肺がん,"Atezolizumab＋CBDCA＋Pemetrexed 療法,（4～6コース目以降）",ATEZOL,IV,1200,mg,1,回,21,日,,,,76-②,45
+L21,肺がん,非小細胞肺がん,"Atezolizumab＋CBDCA＋Pemetrexed 療法,（4～6コース目以降）",PEMETR,IV,500,mg/m^2,1,回,21,日,,,,76-②,46
+L22,肺がん,非小細胞肺がん,Atezolizumab＋CDDP＋Pemetrexed 療法,CDDP,IV,75,mg/m^2,1,回,21,日,,,,76-③,47
+L22,肺がん,非小細胞肺がん,Atezolizumab＋CDDP＋Pemetrexed 療法,ATEZOL,IV,1200,mg,1,回,21,日,,,,76-③,48
+L22,肺がん,非小細胞肺がん,Atezolizumab＋CDDP＋Pemetrexed 療法,PEMETR,IV,500,mg/m^2,1,回,21,日,,,,76-③,49
+L23,肺がん,非小細胞肺がん,Atezolizumab＋CDDP＋Pemetrexed 療法（4～6コース目以降）,ATEZOL,IV,1200,mg,1,回,21,日,,,,76-④,50
+L23,肺がん,非小細胞肺がん,Atezolizumab＋CDDP＋Pemetrexed 療法（4～6コース目以降）,PEMETR,IV,500,mg/m^2,1,回,21,日,,,,76-④,51
+L24,肺がん,非小細胞肺がん,Atezolizumab＋BV＋CBDCA＋PTX 療法,CBDCA,IV,6,AUC,1,回,21,日,,,,82-①,52
+L24,肺がん,非小細胞肺がん,Atezolizumab＋BV＋CBDCA＋PTX 療法,BV,IV,15,mg/kg,1,回,21,日,,,,82-①,53
+L24,肺がん,非小細胞肺がん,Atezolizumab＋BV＋CBDCA＋PTX 療法,PTX,IV,175,mg/m^2,1,回,21,日,,,,82-①,54
+L24,肺がん,非小細胞肺がん,Atezolizumab＋BV＋CBDCA＋PTX 療法,ATEZOL,IV,1200,mg,1,回,21,日,,,,82-①,55
+L25,肺がん,非小細胞肺がん,Atezolizumab＋BV＋CBDCA＋PTX 療法（4～6コース目以降）,ATEZOL,IV,1200,mg,1,回,21,日,,,,82-②,56
+L25,肺がん,非小細胞肺がん,Atezolizumab＋BV＋CBDCA＋PTX 療法（4～6コース目以降）,BV,IV,15,mg/kg,1,回,21,日,,,,82-②,57
+L26,肺がん,非小細胞肺がん,Atezolizumab＋CBDCA＋nab-PTX 療法,CBDCA,IV,6,AUC,1,回,21,日,,,,88-①,58
+L26,肺がん,非小細胞肺がん,Atezolizumab＋CBDCA＋nab-PTX 療法,nab-P,IV,100,mg/m^2,3,回,21,日,,,,88-①,59
+L26,肺がん,非小細胞肺がん,Atezolizumab＋CBDCA＋nab-PTX 療法,ATEZOL,IV,1200,mg,1,回,21,日,,,,88-①,60
+L27,肺がん,非小細胞肺がん,Atezolizumab＋CBDCA＋nab-PTX 療法（4～6コース目以降）,ATEZOL,IV,1200,mg,1,回,21,日,,,,88-②,61
+L28,肺がん,非小細胞肺がん,Nivolumab＋Ipilimumab 療法（ニボルマブ240mg、イピリムマブ1mg/kg）,NIVOLU,IV,240,mg,3,回,42,日,,,,93-①,62
+L28,肺がん,非小細胞肺がん,Nivolumab＋Ipilimumab 療法（ニボルマブ240mg、イピリムマブ1mg/kg）,IPILIM,IV,1,mg/kg,1,回,42,日,,,,93-①,63
+L29,肺がん,非小細胞肺がん,Nivolumab＋Ipilimumab 療法（ニボルマブ360mg、イピリムマブ1mg/kg）,NIVOLU,IV,360,mg,2,回,42,日,,,,93-②,64
+L29,肺がん,非小細胞肺がん,Nivolumab＋Ipilimumab 療法（ニボルマブ360mg、イピリムマブ1mg/kg）,IPILIM,IV,1,mg/kg,1,回,42,日,,,,93-②,65
+L30,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（1コース目）",NIVOLU,IV,360,mg,2,回,42,日,,,,97-①,66
+L30,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（1コース目）",IPILIM,IV,1,mg/kg,1,回,42,日,,,,97-①,67
+L30,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（1コース目）",PEMETR,IV,500,mg/m^2,1,回,42,日,,,,97-①,68
+L30,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（1コース目）",CBDCA,IV,6,AUC,1,回,42,日,,,,97-①,69
+L31,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（2コース目以降、ニボルマブ360mg、イピリムマブ1mg/kg）",NIVOLU,IV,360,mg,2,回,42,日,,A,,97-②,70
+L31,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（2コース目以降、ニボルマブ360mg、イピリムマブ1mg/kg）",IPILIM,IV,1,mg/kg,1,回,42,日,,A,,97-②,71
+L32,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（2コース目以降、ニボルマブ240mg、イピリムマブ1mg/kg）",NIVOLU,IV,240,mg,3,回,42,日,,B,,98-③,76
+L32,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋Pemetrexed 療法,（2コース目以降、ニボルマブ240mg、イピリムマブ1mg/kg）",IPILIM,IV,1,mg/kg,1,回,42,日,,B,,98-③,77
+L33,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（1コース目）",NIVOLU,IV,360,mg,2,回,42,日,,,,98-①,78
+L33,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（1コース目）",IPILIM,IV,1,mg/kg,1,回,42,日,,,,98-①,79
+L33,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（1コース目）",PEMETR,IV,500,mg,2,回,42,日,,,,98-①,80
+L33,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（1コース目）",CDDP,IV,75,mg/m^2,2,回,42,日,,,,98-①,81
+L34,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（2コース目以降、ニボルマブ360mg、イピリムマブ1mg/kg）",NIVOLU,IV,360,mg,2,回,42,日,,A,,98-②,82
+L34,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（2コース目以降、ニボルマブ360mg、イピリムマブ1mg/kg）",IPILIM,IV,1,mg/kg,1,回,42,日,,A,,98-②,83
+L35,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（1コース目）",NIVOLU,IV,360,mg,2,回,42,日,,,,98-③,84
+L35,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（1コース目）",IPILIM,IV,1,mg/kg,1,回,42,日,,,,98-③,85
+L35,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（1コース目）",PEMETR,IV,500,mg,2,回,42,日,,,,98-③,86
+L35,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（1コース目）",CDDP,IV,75,mg/m^2,2,回,42,日,,,,98-③,87
+L36,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（2コース目以降、ニボルマブ240mg、イピリムマブ1mg/kg）",NIVOLU,IV,240,mg,3,回,42,日,,B,,98-④,88
+L36,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CDDP＋Pemetrexed 療法,（2コース目以降、ニボルマブ240mg、イピリムマブ1mg/kg）",IPILIM,IV,1,mg/kg,1,回,42,日,,B,,98-④,89
+L37,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（1コース目）",NIVOLU,IV,360,mg,2,回,42,日,,,,103-①,90
+L37,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（1コース目）",IPILIM,IV,1,mg/kg,1,回,42,日,,,,103-①,91
+L37,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（1コース目）",PTX,IV,200,mg/m^2,1,回,42,日,,,,103-①,92
+L37,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（1コース目）",CBDCA,IV,6,AUC,1,回,42,日,,,,103-①,93
+L38,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（2コース目以降、ニボルマブ360mg、イピリムマブ1mg/kg）",NIVOLU,IV,360,mg,2,回,42,日,,A,,103-②,94
+L38,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（2コース目以降、ニボルマブ360mg、イピリムマブ1mg/kg）",IPILIM,IV,1,mg/kg,1,回,42,日,,A,,103-②,95
+L39,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（1コース目）",NIVOLU,IV,360,mg,2,回,42,日,,,,103-③,96
+L39,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（1コース目）",IPILIM,IV,1,mg/kg,1,回,42,日,,,,103-③,97
+L39,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（1コース目）",PTX,IV,200,mg/m^2,1,回,42,日,,,,103-③,98
+L39,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（1コース目）",CBDCA,IV,6,AUC,1,回,42,日,,,,103-③,99
+L40,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（2コース目以降、ニボルマブ240mg、イピリムマブ1mg/kg）",NIVOLU,IV,240,mg,2,回,42,日,,B,,103-④,100
+L40,肺がん,非小細胞肺がん,"Nivolumab＋Ipilimumab＋CBDCA＋PTX 療法,（2コース目以降、ニボルマブ240mg、イピリムマブ1mg/kg）",IPILIM,IV,1,mg/kg,1,回,42,日,,B,,103-④,101
+L41,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋PTX＋BV 療法,NIVOLU,IV,360,mg,1,回,21,日,,,,107-①,102
+L41,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋PTX＋BV 療法,CBDCA,IV,6,AUC,1,回,21,日,,,,107-①,103
+L41,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋PTX＋BV 療法,PTX,IV,200,mg/m^2,1,回,21,日,,,,107-①,104
+L41,肺がん,非小細胞肺がん,Nivolumab＋CBDCA＋PTX＋BV 療法,BV,IV,15,mg/kg,1,回,21,日,,,,107-①,105
+L42,肺がん,非小細胞肺がん,"Nivolumab＋CBDCA＋PTX＋BV 療法,（4～6コース目以降）",NIVOLU,IV,360,mg,1,回,21,日,,,,107-②,106
+L42,肺がん,非小細胞肺がん,"Nivolumab＋CBDCA＋PTX＋BV 療法,（4～6コース目以降）",BV,IV,15,mg/kg,1,回,21,日,,,,107-②,107
+L43,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋Pemetrexed 療法,（1～4コース目）",PEMETR,IV,500,mg/m^2,1,回,21,日,,,,111-①,108
+L43,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋Pemetrexed 療法,（1～4コース目）",CBDCA,IV,5,AUC,1,回,21,日,,,,111-①,109
+L43,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋Pemetrexed 療法,（1～4コース目）",PEMBRO,IV,200,mg,1,回,21,日,,,,111-①,110
+L44,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋Pemetrexed 療法,（5コース目以降）",PEMBRO,IV,200,mg,1,回,21,日,,,,111-②,111
+L44,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋Pemetrexed 療法,（5コース目以降）",PEMETR,IV,500,mg/m^2,1,回,21,日,,,,111-②,112
+L45,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋nab-PTX療法,（1～4コース目）",nab-P,IV,100,mg/m^2,3,回,21,日,,,,117-①,113
+L45,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋nab-PTX療法,（1～4コース目）",CBDCA,IV,6,AUC,1,回,21,日,,,,117-①,114
+L45,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋nab-PTX療法,（1～4コース目）",PEMBRO,IV,200,mg,1,回,21,日,,,,117-①,115
+L46,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋nab-PTX療法,（5コース目）",PEMBRO,IV,200,mg,1,回,21,日,,,,117-②,116
+L47,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋PTX 療法,（1～4コース目）",PTX,IV,200,mg/m^2,1,回,21,日,,,,117-③,117
+L47,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋PTX 療法,（1～4コース目）",PEMBRO,IV,200,mg/m^2,1,回,21,日,,,,117-③,118
+L47,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋PTX 療法,（1～4コース目）",CBDCA,IV,6,AUC,1,回,21,日,,,,117-③,119
+L48,肺がん,非小細胞肺がん,"Pembrolizumab＋CBDCA＋PTX 療法,（5コース目以降）",PEMBRO,IV,200,mg/m^2,1,回,21,日,,,,117-④,120
+L49,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋Pemetrexed 療法,（1～4コース目）",DURVAL,IV,1500,mg,1,回,21,日,,,,122-①,121
+L49,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋Pemetrexed 療法,（1～4コース目）",TREME,IV,75,mg,1,回,21,日,,,,122-①,122
+L49,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋Pemetrexed 療法,（1～4コース目）",CBDCA,IV,6,AUC,1,回,21,日,,,,122-①,123
+L49,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋Pemetrexed 療法,（1～4コース目）",PEMETR,IV,500,mg/m^2,1,回,21,日,,,,122-①,124
+L49,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋Pemetrexed 療法,（1～4コース目）",DURVAL,IV,1500,mg,1,回,28,日,,,,122-①,125
+L50,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋Pemetrexed 療法,（5コース目以降）",PEMETR,IV,500,mg/m^2,1,回,28,日,,,,122-②,126
+L50,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋Pemetrexed 療法,（5コース目以降）",TREME,IV,75,mg,1,回,28,日,,,,122-②,127
+L50,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋Pemetrexed 療法,（5コース目以降）",DURVAL,IV,1500,mg,1,回,21,日,,,,122-②,128
+L51,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋Pemetrexed 療法,（1～4コース目）",TREME,IV,75,mg,1,回,21,日,,,,122-③,129
+L51,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋Pemetrexed 療法,（1～4コース目）",CDDP,IV,75,mg/m^2,1,回,21,日,,,,122-③,130
+L51,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋Pemetrexed 療法,（1～4コース目）",PEMETR,IV,500,mg/m^2,1,回,21,日,,,,122-③,131
+L51,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋Pemetrexed 療法,（1～4コース目）",DURVAL,IV,1500,mg,1,回,28,日,,,,122-③,132
+L52,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋Pemetrexed 療法,（5コース目以降）",PEMETR,IV,500,mg/m^2,1,回,28,日,,,,122-④,133
+L52,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋Pemetrexed 療法,（5コース目以降）",DURVAL,IV,1500,mg,1,回,28,日,,,,122-④,134
+L52,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋Pemetrexed 療法,（5コース目以降）",TREME,IV,75,mg,1,回,28,日,,,,122-④,135
+L53,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋nab-PTX療法,（1～4コース目）",DURVAL,,1500,mg,1,回,21,日,,,,132-①,136
+L53,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋nab-PTX療法,（1～4コース目）",TREME,,75,mg,1,回,21,日,,,,132-①,137
+L53,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋nab-PTX療法,（1～4コース目）",CBDCA,,6,AUC,1,回,21,日,,,,132-①,138
+L53,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋nab-PTX療法,（1～4コース目）",nab-P,,100,mg/m^2,3,回,21,日,,,,132-①,139
+L54,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋nab-PTX療法,(5コース目以降)",DURVAL,,1500,mg,1,回,28,日,,,,132-②,140
+L54,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋nab-PTX療法,(5コース目以降)",TREME,,75,mg,1,回,28,日,,,,132-②,141
+L55,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋GEM 療法,（1～4コース目）",DURVAL,,1500,mg,1,回,21,日,,,,136-①,142
+L55,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋GEM 療法,（1～4コース目）",TREME,,75,mg,1,回,21,日,,,,136-①,143
+L55,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋GEM 療法,（1～4コース目）",CBDCA,,6,AUC,2,回,21,日,,,,136-①,144
+L55,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋GEM 療法,（1～4コース目）",GEM,,1250,mg/m^2,1,回,21,日,,,,136-①,145
+L57,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋GEM 療法,（5コース目以降）",TREME,,75,mg,1,回,28,日,,,,136-②,146
+L57,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CBDCA＋GEM 療法,（5コース目以降）",DURVAL,,1500,mg,1,回,28,日,,,,136-②,147
+L58,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋GEM 療法,（1～4コース目）",DURVAL,,1500,mg,1,回,21,日,,,,136-③,148
+L58,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋GEM 療法,（1～4コース目）",TREME,,75,mg,1,回,21,日,,,,136-③,149
+L58,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋GEM 療法,（1～4コース目）",CDDP,,6,AUC,1,回,21,日,,,,136-③,150
+L58,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋GEM 療法,（1～4コース目）",GEM,,1250,mg/m^2,2,回,21,日,,,,136-③,151
+L59,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋GEM 療法,(5コース目以降)",DURVAL,,1500,mg,1,回,28,日,,,,136-④,152
+L59,肺がん,非小細胞肺がん,"Durvalumab＋Tremelimumab＋CDDP＋GEM 療法,(5コース目以降)",TREME,,75,mg,1,回,28,日,,,,136-④,153
+L60,肺がん,非小細胞肺がん,Pembrolizumab 単独療法、3週ごと,PEMBRO,,200,mg,1,回,21,日,,,,141-①,154
+L61,肺がん,非小細胞肺がん,Pembrolizumab 単独療法、6週ごと,PEMBRO,,400,mg,1,回,42,日,,,,141-②,155
+L62,肺がん,非小細胞肺がん,Atezolizumab 単独療法,ATEZOL,,1200,mg,1,回,21,日,,,,145,156
+L63,肺がん,非小細胞肺がん,"CDDP＋Pemetrexed 療法,（1～4コース目）",CDDP,,75,mg/m^2,1,回,21,日,,,,148-①,157
+L63,肺がん,非小細胞肺がん,"CDDP＋Pemetrexed 療法,（1～4コース目）",PEMETR,,500,mg/m^2,1,回,21,日,,,,148-①,158
+L64,肺がん,非小細胞肺がん,"CDDP＋Pemetrexed 療法,（5コース目以降）",PEMETR,,500,mg/m^2,1,回,21,日,,,,148-②,159
+L65,肺がん,非小細胞肺がん,"TC（PTX＋CBDCA） ± BV 療法,（1～4コース目）",CBDCA,,6,AUC,1,回,21,日,,,,153-①,160
+L65,肺がん,非小細胞肺がん,"TC（PTX＋CBDCA） ± BV 療法,（1～4コース目）",PTX,,200,mg/m^2,1,回,21,日,,,,153-①,161
+L65,肺がん,非小細胞肺がん,"TC（PTX＋CBDCA） ± BV 療法,（1～4コース目）",BV,,15,mg/kg,1,回,21,日,,,,153-①,162
+L66,肺がん,非小細胞肺がん,"TC（PTX＋CBDCA） ± BV 療法,（5コース目以降）",BV,,15,mg/kg,1,回,21,日,,,,153-②,163
+L67,肺がん,非小細胞肺がん,Nedaplatin＋DTX 療法,NEDAPL,,100,mg/m^2,1,回,21,日,,,,158,164
+L68,肺がん,非小細胞肺がん,Nedaplatin＋DTX 療法,DTX,,60,mg/m^2,1,回,21,日,,,,158,165
+L69,肺がん,非小細胞肺がん,"CDDP＋GEM＋Necitumumab 療法,（1～4コース目）",CDDP,,75,mg/m^2,1,回,21,日,,,,162-①,166
+L69,肺がん,非小細胞肺がん,"CDDP＋GEM＋Necitumumab 療法,（1～4コース目）",GEM,,1250,mg/m^2,2,回,21,日,,,,162-①,167
+L69,肺がん,非小細胞肺がん,"CDDP＋GEM＋Necitumumab 療法,（1～4コース目）",NECITU,,800,mg,2,回,21,日,,,,162-①,168
+L70,肺がん,非小細胞肺がん,"CDDP＋GEM＋Necitumumab 療法,（5コース目以降）",NECITU,,800,mg,2,回,21,日,,,,162-②,169
+L71,肺がん,非小細胞肺がん,Pemetrexed 単独療法,PEMETR,,500,mg/m^2,1,回,21,日,,,,169,170
+L72,肺がん,非小細胞肺がん,Ramucirumab+DTX療法,RAMUCI,,10,mg/kg,1,回,21,日,,,,172,171
+L72,肺がん,非小細胞肺がん,Ramucirumab+DTX療法,DTX,,60,mg/m^2,1,回,21,日,,,,172,172
+L73,肺がん,非小細胞肺がん,nab-PTX 単独療法,nab-P,,100,mg/m^2,3,回,21,日,,,,178,173
+L74,肺がん,非小細胞肺がん,Nivolumab 単独療法、2週ごと,NIVOLU,,240,mg,1,回,14,日,,,,181-①,174
+L75,肺がん,非小細胞肺がん,Nivolumab 単独療法、4週ごと,NIVOLU,,480,mg,1,回,28,日,,,,181-②,175
+L76,肺がん,非小細胞肺がん,Gefitinib単独療法,GEFITI,,250,mg,1,回,1,日,,,,185,176
+L77,肺がん,非小細胞肺がん,"Gefitinib＋CBDCA＋Pemetrexed 療法,（1～6コース目）",CBDCA,,5,AUC,1,回,21,日,,,,187-①,177
+L77,肺がん,非小細胞肺がん,"Gefitinib＋CBDCA＋Pemetrexed 療法,（1～6コース目）",PEMETR,,500,mg/m^2,1,回,21,日,,,,187-①,178
+L77,肺がん,非小細胞肺がん,"Gefitinib＋CBDCA＋Pemetrexed 療法,（1～6コース目）",GEFITI,,250,mg,21,回,21,日,,,,187-①,179
+L78,肺がん,非小細胞肺がん,"Gefitinib＋CBDCA＋Pemetrexed 療法,（7コース目以降）",PEMETR,,500,mg/m^2,1,回,21,日,,,,187-②,180
+L78,肺がん,非小細胞肺がん,"Gefitinib＋CBDCA＋Pemetrexed 療法,（7コース目以降）",GEFITI,,250,mg,21,回,21,日,,,,187-②,181
+L79,肺がん,非小細胞肺がん,"Osimertinib＋CBDCA＋Pemetrexed 療法,（1～4コース目）",CBDCA,,5,AUC,1,回,21,日,,,,191-①,182
+L79,肺がん,非小細胞肺がん,"Osimertinib＋CBDCA＋Pemetrexed 療法,（1～4コース目）",PEMETR,,500,mg/m^2,1,回,21,日,,,,191-①,183
+L79,肺がん,非小細胞肺がん,"Osimertinib＋CBDCA＋Pemetrexed 療法,（1～4コース目）",OSIMER,,80,mg,21,回,21,日,,,,191-①,184
+L80,肺がん,非小細胞肺がん,"Osimertinib＋CBDCA＋Pemetrexed 療法,（5コース目以降）",PEMETR,,500,mg/m^2,1,回,21,日,,,,191-②,185
+L80,肺がん,非小細胞肺がん,"Osimertinib＋CBDCA＋Pemetrexed 療法,（5コース目以降）",OSIMER,,80,mg,21,回,21,日,,,,191-②,186
+L81,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（1コース目day1のみ）",AMIVAN,,350,mg,1,回,21,日,,,,196-①,187
+L81,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（1コース目day2のみ）",AMIVAN,,1050,mg,1,回,21,日,,,,196-①,188
+L81,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（1コース目）",AMIVAN,,1400,mg,2,回,21,日,,,,196-①,189
+L81,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（1コース目）",CBDCA,,5,AUC,1,回,21,日,,,,196-①,190
+L81,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（1コース目）",PEMETR,,500,mg/m^2,1,回,21,日,,,,196-①,191
+L82,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（2コース目）",CBDCA,,5,AUC,1,回,21,日,,,,196-②,192
+L82,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（2コース目）",PEMETR,,500,mg/m^2,1,回,21,日,,,,196-②,193
+L82,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（2コース目）",AMIVAN,,1400,mg,1,回,21,日,,,,196-②,194
+L83,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（3～4コース目）",AMIVAN,,1750,mg,1,回,21,日,,,,196-③,195
+L83,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（3～4コース目）",CBDCA,,5,AUC,1,回,21,日,,,,196-③,196
+L83,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（3～4コース目）",PEMETR,,500,mg/m^2,1,回,21,日,,,,196-③,197
+L84,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（5コース目以降）",AMIVAN,,1750,mg,1,回,21,日,,,,196-④,198
+L84,肺がん,非小細胞肺がん,"Amivantamab + CBDCA + Pemetrexed 療法,（5コース目以降）",PEMETR,,500,mg/m^2,1,回,21,日,,,,196-④,199
+L85,肺がん,非小細胞肺がん,Erlotinib ± BV 療法,ERLOTI,,150,mg,21,回,21,日,,,,204,200
+L86,肺がん,非小細胞肺がん,Erlotinib ± BV 療法,BV,,15,mg/kg,1,回,21,日,,,,204,201
+L87,肺がん,非小細胞肺がん,Erlotinib＋Ramucirumab 療法,ERLOTI,,150,mg,14,回,14,日,,,,208,202
+L87,肺がん,非小細胞肺がん,Erlotinib+Ramucirumab療法,RAMUCI,,10,mg/kg,1,回,14,日,,,,208,203
+L88,肺がん,非小細胞肺がん,Afatinib 単独療法,AFATIN,,40,mg,1,回,1,日,,,,214,204
+L89,肺がん,非小細胞肺がん,Osimertinib 単独療法,OSIMER,,80,mg,1,回,1,日,,,,217,205
+L90,肺がん,非小細胞肺がん,Lorlatinib 単独療法,LORLAT,,100,mg,1,回,1,日,,,,221,206
+L91,肺がん,非小細胞肺がん,Alectinib単独療法、進行・再発,ALECTI,,300,mg,2,回,1,日,,,,227-①,207
+L92,肺がん,非小細胞肺がん,Alectinib単独療法、術後補助,ALECTI,,600,mg,2,回,1,日,,,,227-②,208
+L93,肺がん,非小細胞肺がん,Brigatinib 単独療法、7日間連日投与,BRIGAT,,90,mg,1,回,7,日,,,,231-①,209
+L94,肺がん,非小細胞肺がん,Brigatinib 単独療法、連日投与,BRIGAT,,180,mg,1,回,1,日,,,,231-②,210
+L95,肺がん,非小細胞肺がん,Ceritinib単独療法,CERITI,,450,mg,1,回,1,日,,,,236,211
+L96,肺がん,非小細胞肺がん,Crizotinib単独療法,CRIZOT,,250,mg,2,回,1,日,,,,240,212
+L97,肺がん,非小細胞肺がん,Entrectinib 単独療法,ENTREC,,600,mg,1,回,1,日,,,,243,213
+L98,肺がん,非小細胞肺がん,Repotrectinib 単独療法（Day1～14）,REPOTRE,,160,mg,1,回,1,日,,,,247-①,214
+L99,肺がん,非小細胞肺がん,Repotrectinib 単独療法（Day15以降）,REPOTRE,,160,mg,2,回,1,日,,,,247-②,215
+U01,泌尿器がん,膀胱がん,GC(GEM+CDDP)療法,GEM,,1000,mg/m^2,3,回,28,日,,,,823,560
+U01,泌尿器がん,膀胱がん,GC(GEM+CDDP)療法,CDDP,,70,mg/m^2,1,回,28,日,,,,823,561
+U02,泌尿器がん,膀胱がん,Avelumab単独療法,AVELUM,,10,mg,1,回,14,日,,,,826,562
+U03,泌尿器がん,膀胱がん,Pembrolizumab単独療法3週ごと,PEMBRO,,200,mg,1,回,21,日,,,,831-①,563
+U04,泌尿器がん,膀胱がん,Pembrolizumab単独療法6週ごと,PEMBRO,,400,mg,1,回,42,日,,,,831-②,564
+U05,泌尿器がん,膀胱がん,Enfortumab Vedotin 単独療法,ENFORT,,1,mg/kg,3,回,28,日,,,,835,565
+U06,泌尿器がん,前立腺がん,DP(DTX+PSL)療法,DTX,,75,mg/m^2,1,回,21,日,,,,840,566
+U06,泌尿器がん,前立腺がん,DP(DTX+PSL)療法,PSL,,5,mg,42,回,21,日,,,,840,567
+U07,泌尿器がん,前立腺がん,Cabazitaxel+PSL療法,CABAZI,,25,mg/m^2,1,回,21,日,,,,843,568
+U07,泌尿器がん,前立腺がん,Cabazitaxel+PSL療法,PSL,,5,mg,42,回,21,日,,,,843,569
+U08,泌尿器がん,前立腺がん,Abiraterone+PSL療法,ABIRAT,PO,1000,mg,1,回,1,日,,,,847,570
+U08,泌尿器がん,前立腺がん,Abiraterone+PSL療法,PSL,PO,5,mg,2,回,1,日,,,,847,571
+U09,泌尿器がん,前立腺がん,Enzalutamide単独療法,ENZALU,PO,160,mg,1,回,1,日,,,,850,572
+U10,泌尿器がん,前立腺がん,Olaparib＋Abiraterone＋PSL 療法,OLAPAR,PO,300,mg,2,回,1,日,,,,853,573
+U10,泌尿器がん,前立腺がん,Olaparib＋Abiraterone＋PSL 療法,ABIRAT,PO,1000,mg,1,回,1,日,,,,853,574
+U10,泌尿器がん,前立腺がん,Olaparib＋Abiraterone＋PSL 療法,PSL,PO,5,mg,2,回,1,日,,,,853,575
+U11,泌尿器がん,前立腺がん,Olaparib単独療法,OLAPAR,PO,300,mg,2,回,1,日,,,,857,576
+U12,泌尿器がん,前立腺がん,Darolutamide＋DTX 療法,DTX,IV,75,mg/m^2,1,回,1,日,,,,860,577
+U12,泌尿器がん,前立腺がん,Darolutamide＋DTX 療法,DAROLUTA,PO,600,mg,1,回,1,日,,,,860,578
+U13,泌尿器がん,前立腺がん,Darolutamide 単独療法,DAROLUTA,PO,600,mg,2,回,1,日,,,,864,579
+U14,泌尿器がん,前立腺がん,Apalutamide単独療法,APALUT,PO,240,mg,1,回,1,日,,,,866,580
+U15,泌尿器がん,胚細胞腫瘍,BEP(CDDP+VP-16+BLM)療法,CDDP,,20,mg/m^2,5,回,21,日,,,,870,581
+U15,泌尿器がん,胚細胞腫瘍,BEP(CDDP+VP-16+BLM)療法,ETP,,100,mg/m^2,5,回,21,日,,,,870,582
+U15,泌尿器がん,胚細胞腫瘍,BEP(CDDP+VP-16+BLM)療法,BLM,,30,mg,3,回,21,日,,,,870,583
+U16,泌尿器がん,胚細胞腫瘍,EP(CDDP+VP-16)療法,CDDP,,20,mg/m^2,5,回,21,日,,,,875,584
+U16,泌尿器がん,胚細胞腫瘍,EP(CDDP+VP-16)療法,ETP,,100,mg/m^2,5,回,21,日,,,,875,585
+U17,泌尿器がん,胚細胞腫瘍,VIP(CDDP+VP-16+IFM)療法,CDDP,,20,mg/m^2,5,回,21,日,,,,879,586
+U17,泌尿器がん,胚細胞腫瘍,VIP(CDDP+VP-16+IFM)療法,ETP,,75,mg/m^2,5,回,21,日,,,,879,587
+U17,泌尿器がん,胚細胞腫瘍,VIP(CDDP+VP-16+IFM)療法,IFM,,1200,mg/m^2,5,回,21,日,,,,879,588
+U18,泌尿器がん,胚細胞腫瘍,VeIP(CDDP+IFM+VLB)療法,CDDP,,20,mg/m^2,5,回,21,日,,,,883,589
+U18,泌尿器がん,胚細胞腫瘍,VeIP(CDDP+IFM+VLB)療法,IFM,,1200,mg/m^2,5,回,21,日,,,,883,590
+U18,泌尿器がん,胚細胞腫瘍,VeIP(CDDP+IFM+VLB)療法,VLB,,0,mg/kg,2,回,21,日,,,,883,591
+U19,泌尿器がん,腎細胞がん,Pembrolizumab+Axitinib療法3週ごと,PEMBRO,,200,mg,1,回,21,日,,,,886-①,592
+U19,泌尿器がん,腎細胞がん,Pembrolizumab+Axitinib療法3週ごと,AXITIN,,5,mg,42,回,21,日,,,,886-①,593
+U20,泌尿器がん,腎細胞がん,Pembrolizumab+Axitinib療法6週ごと,PEMBRO,,400,mg,1,回,42,日,,,,886-②,594
+U20,泌尿器がん,腎細胞がん,Pembrolizumab+Axitinib療法6週ごと,AXITIN,,5,mg,82,回,42,日,,,,886-②,595
+U21,泌尿器がん,腎細胞がん,Avelumab+Axitinib療法,AVELUM,,10,mg/kg,1,回,14,日,,,,892,596
+U21,泌尿器がん,腎細胞がん,Avelumab+Axitinib療法,AXITIN,,5,mg,28,回,14,日,,,,892,597
+U22,泌尿器がん,腎細胞がん,Nivolumab＋Cabozantinib 療法2週ごと,NIVOLU,IV,240,mg,1,回,14,日,,,,896-①,598
+U22,泌尿器がん,腎細胞がん,Nivolumab＋Cabozantinib 療法2週ごと,CABOZAN,PO,40,mg,14,回,14,日,,,,896-①,599
+U23,泌尿器がん,腎細胞がん,Nivolumab＋Cabozantinib 療法４週ごと,NIVOLU,IV,480,mg,1,回,28,日,,,,896-②,600
+U23,泌尿器がん,腎細胞がん,Nivolumab＋Cabozantinib 療法４週ごと,CABOZAN,PO,40,mg,28,回,28,日,,,,896-②,601
+U24,泌尿器がん,腎細胞がん,Pembrolizumab＋Lenvatinib 療法3週ごと,PEMBRO,IV,200,mg,1,回,21,日,,,,901-①,602
+U24,泌尿器がん,腎細胞がん,Pembrolizumab＋Lenvatinib 療法3週ごと,LENVAT,PO,20,mg,21,回,21,日,,,,901-①,603
+U25,泌尿器がん,腎細胞がん,Pembrolizumab＋Lenvatinib 療法6週ごと,PEMBRO,IV,400,mg,1,回,42,日,,,,901-②,604
+U25,泌尿器がん,腎細胞がん,Pembrolizumab＋Lenvatinib 療法6週ごと,LENVAT,PO,20,mg,42,回,42,日,,,,901-②,605
+U26,泌尿器がん,腎細胞がん,Nivolumab+Ipilimumab療法,NIVOLU,,240,mg,1,回,21,日,,,,905-①,606
+U26,泌尿器がん,腎細胞がん,Nivolumab+Ipilimumab療法,IPILIM,,1,mg/kg,1,回,21,日,,,,905-①,607
+U27,泌尿器がん,腎細胞がん,Nivolumab+Ipilimumab療法,NIVOLU,,240,mg,1,回,21,日,,,,905-②,609
+U27,泌尿器がん,腎細胞がん,Nivolumab+Ipilimumab療法,IPILIM,,1,mg/kg,1,回,21,日,,,,905-②,610
+U28,泌尿器がん,腎細胞がん,Sunitinib単独療法,SUNITI,PO,50,mg,1,回,42,日,,,,908,612
+U29,泌尿器がん,腎細胞がん,Pazopanib単独療法,PAZOPA,PO,800,mg,1,回,1,日,,,,911,613
+U30,泌尿器がん,腎細胞がん,Cabozantinib単独療法,CABOZAN,PO,60,mg,1,回,1,日,,,,917,614
+U31,泌尿器がん,腎細胞がん,Nivolumab 単独療法2週ごと,NIVOLU,PO,240,mg,1,回,14,日,,,,919-①,615
+U32,泌尿器がん,腎細胞がん,Nivolumab 単独療法4週ごと,NIVOLU,PO,480,mg,1,回,28,日,,,,919-②,616
+U33,泌尿器がん,腎細胞がん,Axitinib単独療法,AXITIN,PO,5,mg,2,回,1,日,,,,921,617
+U34,泌尿器がん,腎細胞がん,Sorafenib単独療法,SORAFE,PO,400,mg,2,回,1,日,,,,926,618
+U35,泌尿器がん,腎細胞がん,Everolimus単独療法,EVEROL,PO,10,mg,1,回,1,日,,,,930,619
+U36,泌尿器がん,腎細胞がん,Temsirolimus単独療法,TEMSIR,PO,25,mg,1,回,7,日,,,,935,620
+U37,泌尿器がん,腎細胞がん,IFN-α単独療法,IFN-α,IV,10000000,IU,3,回,7,日,,,,940,621
+U38,泌尿器がん,腎細胞がん,Nivolumab+Ipilimumab療法4コース以降,NIVOLU,,240,mg,1,回,14,日,,,,905-①,608
+U39,泌尿器がん,腎細胞がん,Nivolumab+Ipilimumab療法4コース以降,NIVOLU,,480,mg,1,回,14,日,,,,905-②,611
